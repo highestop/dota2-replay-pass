@@ -30,9 +30,10 @@ enum PassTheme {
         }
     }
 
-    /// Condensed numerals shared by scores and K/D/A.
-    static func numerals(_ size: CGFloat, weight: Font.Weight = .bold) -> Font {
-        .system(size: size, weight: weight).width(.condensed).monospacedDigit()
+    /// Smiley Sans covers Chinese, Latin, and numerals. Its slant matches the torn ticket edge.
+    @MainActor static func font(_ size: CGFloat) -> Font {
+        _ = AssetLoader.shared // registers the bundled font
+        return .custom("SmileySans-Oblique", fixedSize: size)
     }
 
     private static func dynamic(light: UInt32, dark: UInt32) -> Color {

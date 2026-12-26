@@ -37,15 +37,15 @@ struct ReplayRowView: View {
         .onHover { isHovered = $0 }
         .contextMenu {
             if canShare {
-                Button("分享海报") { viewModel.openSharePoster(for: item) }
+                Button("Share Poster") { viewModel.openSharePoster(for: item) }
             }
             if canRename {
-                Button("修改别名") { beginTitleEdit() }
+                Button("Rename") { beginTitleEdit() }
             }
-            Button("在 Finder 中显示") { viewModel.revealInFinder(item) }
-            Button("复制比赛编号") { viewModel.copyMatchID(item) }
+            Button("Show in Finder") { viewModel.revealInFinder(item) }
+            Button("Copy Match ID") { viewModel.copyMatchID(item) }
             Divider()
-            Button("删除录像…") { showDeleteConfirm = true }
+            Button("Delete Replay…") { showDeleteConfirm = true }
         }
     }
 
@@ -58,17 +58,17 @@ struct ReplayRowView: View {
     private var titleLine: some View {
         HStack(spacing: 0) {
             if isEditingTitle {
-                TextField("录像别名", text: $draftTitle)
+                TextField("Replay name", text: $draftTitle)
                     .textFieldStyle(.plain)
-                    .font(.system(size: 14, weight: .semibold))
+                    .font(PassTheme.font(17))
                     .focused($titleFieldFocused)
                     .onSubmit { commitTitleEdit() }
                     .onExitCommand { cancelTitleEdit() }
-                IconButton(symbol: "checkmark", help: "保存") { commitTitleEdit() }
-                IconButton(symbol: "xmark", help: "取消") { cancelTitleEdit() }
+                IconButton(icon: .confirm, help: "Save") { commitTitleEdit() }
+                IconButton(icon: .cancel, help: "Cancel") { cancelTitleEdit() }
             } else {
                 Text(verbatim: item.displayTitle)
-                    .font(.system(size: 14, weight: .semibold))
+                    .font(PassTheme.font(17))
                     .lineLimit(1)
                     .help(Text(verbatim: "#\(item.matchID)"))
 
@@ -84,16 +84,19 @@ struct ReplayRowView: View {
     private var actions: some View {
         HStack(spacing: 2) {
             if isHovered || showDeleteConfirm {
-                IconButton(symbol: "trash", help: "删除录像", tint: PassTheme.destructive) { showDeleteConfirm = true }
+                IconButton(icon: .trash, help: "Delete Replay", tint: PassTheme.destructive) { showDeleteConfirm = true }
                     .popover(isPresented: $showDeleteConfirm, arrowEdge: .bottom) { deleteConfirmPopover }
-                IconButton(symbol: "number", help: "复制比赛编号") { viewModel.copyMatchID(item) }
-                IconButton(symbol: "folder", help: "在 Finder 中显示") { viewModel.revealInFinder(item) }
+                Button { viewModel.copyMatchID(item) } label: { Text(verbatim: "#").font(PassTheme.font(17)) }
+                    .buttonStyle(IconButtonStyle())
+                    .help("Copy Match ID")
+                    .accessibilityLabel(Text("Copy Match ID"))
+                IconButton(icon: .folder, help: "Show in Finder") { viewModel.revealInFinder(item) }
             }
             if canRename, isHovered {
-                IconButton(symbol: "pencil", help: "修改别名") { beginTitleEdit() }
+                IconButton(icon: .rename, help: "Rename") { beginTitleEdit() }
             }
             if canShare {
-                IconButton(symbol: "square.and.arrow.up", help: "分享海报") { viewModel.openSharePoster(for: item) }
+                IconButton(icon: .share, help: "Share Poster") { viewModel.openSharePoster(for: item) }
             }
         }
     }
@@ -104,45 +107,44 @@ struct ReplayRowView: View {
         HStack(spacing: 10) {
             if let match = item.match {
                 Text(ReplayFormatters.shortDate(match.startTime))
-                    .help("对局时间 \(ReplayFormatters.fullDate(match.startTime))")
-                Text(match.formattedDuration).help("对局时长")
+                    .help("Played \(ReplayFormatters.fullDate(match.startTime))")
+                Text(match.formattedDuration).help("Match duration")
                 modeLabel(match.gameMode)
             } else {
-                Text("没有对局信息")
+                Text("No match details")
             }
 
             Spacer(minLength: 0)
 
             if item.syncStatus == .flagMismatchOnDisk {
-                Image(systemName: "exclamationmark.triangle.fill")
+                GameIcon(name: .warning, size: 13)
                     .foregroundStyle(PassTheme.warning)
-                    .help("文件已在本地，但 Dota 2 尚未识别，重启游戏即可同步")
+                    .help("Dota 2 has not picked up this file yet. Restart the game to sync it.")
             }
             if let downloaded = item.downloadedAt {
                 HStack(spacing: 3) {
-                    Image(systemName: "arrow.down.to.line").font(.system(size: 9, weight: .medium))
+                    GameIcon(name: .download, size: 11)
                     Text(ReplayFormatters.shortDate(downloaded))
                 }
-                .help("下载时间 \(ReplayFormatters.fullDate(downloaded))")
+                .help("Downloaded \(ReplayFormatters.fullDate(downloaded))")
             }
             Text(ReplayFormatters.byteCount(item.fileSizeBytes))
                 .help(Text(verbatim: item.fileName))
         }
-        .font(.system(size: 11))
-        .monospacedDigit()
+        .font(PassTheme.font(13))
         .foregroundStyle(.secondary)
         .lineLimit(1)
     }
 
     @ViewBuilder
     private func modeLabel(_ mode: GameModeKind) -> some View {
-        HStack(spacing: 3) {
-            Image(systemName: mode.sfSymbol).font(.system(size: 10))
+        HStack(spacing: 4) {
+            GameIcon(name: mode.icon, size: 14)
             if !mode.hasDistinctSymbol {
-                Text(mode.zhLabel)
+                Text(mode.label)
             }
         }
-        .help(mode.zhLabel)
+        .help(mode.label)
     }
 
     // MARK: - Stub
@@ -152,7 +154,7 @@ struct ReplayRowView: View {
         if let user = item.match?.userPlayer {
             VStack(spacing: 7) {
                 Text(verbatim: "\(user.kills) / \(user.deaths) / \(user.assists)")
-                    .font(PassTheme.numerals(18))
+                    .font(PassTheme.font(23))
                     .foregroundStyle(.white)
                     .lineLimit(1)
                     .minimumScaleFactor(0.8)
@@ -170,27 +172,26 @@ struct ReplayRowView: View {
             }
             .padding(.leading, 2)
             .accessibilityElement(children: .combine)
-            .accessibilityLabel("\(item.userOutcome == .victory ? "胜利" : "失败")，\(user.kdaText)")
+            .accessibilityLabel(Text(verbatim: "\(item.userOutcome.label), \(user.kdaText)"))
         } else {
-            Image(systemName: item.match == nil ? "questionmark" : "eye")
-                .font(.system(size: 18))
+            GameIcon(name: item.match == nil ? .unknown : .spectated, size: 30)
                 .foregroundStyle(.white.opacity(0.6))
-                .help(item.match == nil ? "没有对局信息" : "我没有参加这场对局")
+                .help(item.match == nil ? "No match details" : "I did not play in this match")
         }
     }
 
     private var deleteConfirmPopover: some View {
         VStack(alignment: .leading, spacing: 4) {
-            Text("移到废纸篓？")
-                .font(.system(size: 13, weight: .semibold))
-            Text(verbatim: "\(item.fileName)，\(ReplayFormatters.byteCount(item.fileSizeBytes))")
-                .font(.system(size: 11))
+            Text("Move to Trash?")
+                .font(PassTheme.font(16))
+            Text(verbatim: "\(item.fileName) · \(ReplayFormatters.byteCount(item.fileSizeBytes))")
+                .font(PassTheme.font(13))
                 .foregroundStyle(.secondary)
             HStack(spacing: 8) {
                 Spacer()
-                Button("取消") { showDeleteConfirm = false }
+                Button("Cancel") { showDeleteConfirm = false }
                     .buttonStyle(FilledButtonStyle(height: 24))
-                Button("移到废纸篓") {
+                Button("Move to Trash") {
                     showDeleteConfirm = false
                     viewModel.deleteReplay(item)
                 }

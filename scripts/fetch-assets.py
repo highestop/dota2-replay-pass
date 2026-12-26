@@ -24,21 +24,19 @@ CDN_BASES = [
 
 HEADERS = {"User-Agent": "Dota2ReplayPassAssetFetcher/1.0"}
 
-# Optional Chinese hero names loaded from local Dota 2 localization if available
-def load_zh_hero_names():
-    zh_map = {}
-    url = "https://www.dota2.com/datafeed/herolist?language=schinese"
+def load_zh_names(feed, key):
+    """Official Simplified Chinese names by ID, or an empty map when the feed is unavailable."""
+    url = f"https://www.dota2.com/datafeed/{feed}?language=schinese"
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
         with urllib.request.urlopen(req, timeout=15) as resp:
-            data = json.loads(resp.read().decode("utf-8"))
-        for h in data.get("result", {}).get("data", {}).get("heroes", []):
-            if "id" in h and "name_loc" in h:
-                zh_map[int(h["id"])] = h["name_loc"]
-        print(f"Loaded {len(zh_map)} Chinese hero names from dota2.com.")
+            entries = json.loads(resp.read().decode("utf-8"))["result"]["data"][key]
+        names = {int(e["id"]): e["name_loc"] for e in entries if e.get("name_loc")}
+        print(f"Loaded {len(names)} Chinese names from {feed}.")
+        return names
     except Exception as e:
-        print(f"Note: could not load Chinese hero names ({e}); falling back to English.")
-    return zh_map
+        print(f"Note: could not load Chinese names from {feed} ({e}); falling back to English.")
+        return {}
 
 def fetch_json(url):
     req = urllib.request.Request(url, headers=HEADERS)
@@ -137,7 +135,8 @@ def main():
     print("Fetching OpenDota hero & item constants...")
     heroes_raw = fetch_json("https://api.opendota.com/api/constants/heroes")
     items_raw = fetch_json("https://api.opendota.com/api/constants/items")
-    zh_heroes = load_zh_hero_names()
+    zh_heroes = load_zh_names("herolist", "heroes")
+    zh_items = load_zh_names("itemlist", "itemabilities")
 
     heroes = []
     for k, h in sorted(heroes_raw.items(), key=lambda x: int(x[0])):
@@ -164,6 +163,7 @@ def main():
             "id": item_id,
             "slug": slug,
             "nameEn": it.get("dname") or slug,
+            "nameZh": zh_items.get(item_id) or it.get("dname") or slug,
             "img": it.get("img"),
         })
 
@@ -190,7 +190,7 @@ def main():
 
     catalog = {
         "heroes": heroes,
-        "items": [{"id": i["id"], "slug": i["slug"], "nameEn": i["nameEn"]} for i in items],
+        "items": [{"id": i["id"], "slug": i["slug"], "nameEn": i["nameEn"], "nameZh": i["nameZh"]} for i in items],
     }
     catalog_path = RES_DIR / "catalog.json"
     catalog_path.write_text(json.dumps(catalog, ensure_ascii=False, indent=2), encoding="utf-8")

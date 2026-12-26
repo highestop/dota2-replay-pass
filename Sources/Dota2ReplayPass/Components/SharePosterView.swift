@@ -25,7 +25,7 @@ struct SharePosterCardView: View {
     private var field: Color { PassTheme.outcome(item.userOutcome) }
 
     private var heroName: String? {
-        user.flatMap { AssetLoader.shared.heroMeta(for: $0.heroID)?.nameZh }
+        user.flatMap { AssetLoader.shared.heroMeta(for: $0.heroID)?.name }
     }
 
     private var title: String {
@@ -58,7 +58,7 @@ struct SharePosterCardView: View {
         ZStack(alignment: .topLeading) {
             VStack(alignment: .leading, spacing: 0) {
                 Text(verbatim: title)
-                    .font(.system(size: 28, weight: .bold))
+                    .font(PassTheme.font(34))
                     .lineLimit(2)
                     .fixedSize(horizontal: false, vertical: true)
 
@@ -66,20 +66,17 @@ struct SharePosterCardView: View {
 
                 if let user {
                     HStack(alignment: .lastTextBaseline) {
-                        VStack(alignment: .leading, spacing: -4) {
-                            Text(verbatim: "\(heroName ?? "")  Lv.\(user.level)")
-                                .font(.system(size: 14, weight: .medium))
-                            Text(verbatim: "\(user.kills) / \(user.deaths) / \(user.assists)")
-                                .font(PassTheme.numerals(68))
-                                .lineLimit(1)
-                                .minimumScaleFactor(0.7)
-                        }
+                        Text(verbatim: "\(heroName ?? "")  Lv.\(user.level)")
+                            .font(PassTheme.font(20))
                         Spacer(minLength: 12)
-                        if item.userOutcome != .unknown {
-                            Text(item.userOutcome == .victory ? "胜利" : "失败")
-                                .font(.system(size: 24, weight: .bold))
-                        }
+                        Text(item.userOutcome.label)
+                            .font(PassTheme.font(32))
                     }
+                    Text(verbatim: "\(user.kills)/\(user.deaths)/\(user.assists)")
+                        .font(PassTheme.font(100))
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.7)
+                        .frame(height: 92)
                 }
             }
             .foregroundStyle(.white)
@@ -119,8 +116,8 @@ struct SharePosterCardView: View {
             }
             LinearGradient(
                 stops: [
-                    .init(color: field.opacity(0), location: 0.46),
-                    .init(color: field.opacity(0.94), location: 0.68)
+                    .init(color: field.opacity(0), location: 0.38),
+                    .init(color: field.opacity(0.94), location: 0.67)
                 ],
                 startPoint: .top,
                 endPoint: .bottom
@@ -135,7 +132,7 @@ struct SharePosterCardView: View {
     private var stub: some View {
         VStack(spacing: 14) {
             if let match = item.match {
-                LineupView(match: match, heroWidth: 25, userWidth: 33, spacing: 2, scoreSize: 18)
+                LineupView(match: match, heroWidth: 25, userWidth: 33, spacing: 2, scoreSize: 21)
             }
             if options.showItems, let user {
                 HStack(spacing: 4) {
@@ -151,15 +148,17 @@ struct SharePosterCardView: View {
                         Text(ReplayFormatters.fullDate(match.startTime))
                     }
                     Text(match.formattedDuration)
-                    Text(match.gameMode.zhLabel)
+                    HStack(spacing: 4) {
+                        GameIcon(name: match.gameMode.icon, size: 11)
+                        Text(match.gameMode.label)
+                    }
                 }
                 Spacer(minLength: 0)
                 if options.showMatchID {
                     Text(verbatim: "#\(item.matchID)")
                 }
             }
-            .font(.system(size: 10.5))
-            .monospacedDigit()
+            .font(PassTheme.font(12.5))
             .foregroundStyle(.secondary)
             .lineLimit(1)
         }
@@ -199,16 +198,16 @@ struct SharePosterModalView: View {
 
             VStack(alignment: .leading, spacing: 0) {
                 VStack(alignment: .leading, spacing: 6) {
-                    Text("标题").foregroundStyle(.secondary)
-                    TextField("使用英雄名", text: $options.customTitle)
+                    Text("Title").foregroundStyle(.secondary)
+                    TextField("Hero name", text: $options.customTitle)
                         .textFieldStyle(.roundedBorder)
                         .controlSize(.large)
                 }
 
                 VStack(spacing: 12) {
-                    toggle("装备", isOn: $options.showItems)
-                    toggle("日期", isOn: $options.showDate)
-                    toggle("比赛编号", isOn: $options.showMatchID)
+                    toggle("Items", isOn: $options.showItems)
+                    toggle("Date", isOn: $options.showDate)
+                    toggle("Match ID", isOn: $options.showMatchID)
                 }
                 .padding(.top, 22)
 
@@ -216,19 +215,19 @@ struct SharePosterModalView: View {
 
                 VStack(spacing: 8) {
                     Button { copyPosterImage() } label: {
-                        Text(feedback == .copied ? "已复制" : "复制图片").frame(maxWidth: .infinity)
+                        Text(feedback == .copied ? "Copied" : "Copy Image").frame(maxWidth: .infinity)
                     }
                     .buttonStyle(FilledButtonStyle(tint: .accentColor))
                     .keyboardShortcut("c", modifiers: [.command, .shift])
 
                     Button { savePosterImage() } label: {
-                        Text(feedback == .saved ? "已保存" : "保存 PNG…").frame(maxWidth: .infinity)
+                        Text(feedback == .saved ? "Saved" : "Save PNG…").frame(maxWidth: .infinity)
                     }
                     .buttonStyle(FilledButtonStyle())
                     .keyboardShortcut("s")
                 }
             }
-            .font(.system(size: 13))
+            .font(PassTheme.font(15))
             .padding(20)
             .padding(.top, 20)
             .frame(width: 232)
@@ -238,7 +237,7 @@ struct SharePosterModalView: View {
         .onExitCommand(perform: onClose)
     }
 
-    private func toggle(_ label: String, isOn: Binding<Bool>) -> some View {
+    private func toggle(_ label: LocalizedStringKey, isOn: Binding<Bool>) -> some View {
         Toggle(isOn: isOn) {
             Text(label).frame(maxWidth: .infinity, alignment: .leading)
         }

@@ -2,23 +2,23 @@ import SwiftUI
 
 /// A borderless icon that gains a filled background on hover and a stronger one while pressed.
 struct IconButton: View {
-    let symbol: String
-    let help: String
+    let icon: GameIcon.Name
+    let help: LocalizedStringKey
     var tint: Color = .primary
     let action: () -> Void
 
     var body: some View {
         Button(action: action) {
-            Image(systemName: symbol).font(.system(size: 12))
+            GameIcon(name: icon)
         }
         .buttonStyle(IconButtonStyle(tint: tint))
         .help(help)
-        .accessibilityLabel(help)
+        .accessibilityLabel(Text(help))
     }
 }
 
-private struct IconButtonStyle: ButtonStyle {
-    let tint: Color
+struct IconButtonStyle: ButtonStyle {
+    var tint: Color = .primary
 
     func makeBody(configuration: Configuration) -> some View {
         HoverReader { isHovered in
@@ -43,7 +43,7 @@ struct FilledButtonStyle: ButtonStyle {
     func makeBody(configuration: Configuration) -> some View {
         HoverReader { isHovered in
             configuration.label
-                .font(.system(size: height > 28 ? 13 : 12, weight: .medium))
+                .font(PassTheme.font(height > 28 ? 15 : 13.5))
                 .foregroundStyle(tint == nil ? Color.primary : .white)
                 .padding(.horizontal, 12)
                 .frame(height: height)

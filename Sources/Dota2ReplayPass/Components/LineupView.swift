@@ -8,7 +8,7 @@ struct LineupView: View {
     var heroWidth: CGFloat = 29
     var userWidth: CGFloat = 38
     var spacing: CGFloat = 3
-    var scoreSize: CGFloat = 19
+    var scoreSize: CGFloat = 23
 
     private static let aspect: CGFloat = 168 / 145
     private var sideWidth: CGFloat { heroWidth * 4 + userWidth + spacing * 4 }
@@ -49,12 +49,12 @@ struct LineupView: View {
             Rectangle()
                 .fill(.tertiary)
                 .frame(width: 1, height: fittedScoreSize * 0.8)
-                .rotationEffect(.degrees(14))
+                .rotationEffect(.degrees(12))
             number(match.direScore, team: .dire)
                 .frame(maxWidth: .infinity, alignment: .leading)
         }
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("天辉 \(match.radiantScore)，夜魇 \(match.direScore)")
+        .accessibilityLabel("Radiant \(match.radiantScore), Dire \(match.direScore)")
     }
 
     /// Triple-digit scores shrink to keep clear of the portraits.
@@ -64,8 +64,8 @@ struct LineupView: View {
 
     private func number(_ value: Int, team: TeamSide) -> some View {
         let emphasized = match.winningTeam == nil || match.winningTeam == team
-        return Text("\(value)")
-            .font(PassTheme.numerals(fittedScoreSize, weight: emphasized ? .bold : .regular))
+        return Text(verbatim: "\(value)")
+            .font(PassTheme.font(fittedScoreSize))
             .foregroundStyle(emphasized ? .primary : .secondary)
             .lineLimit(1)
             .fixedSize()
@@ -78,7 +78,7 @@ private struct HeroPortrait: View {
     let height: CGFloat
 
     var body: some View {
-        let name = AssetLoader.shared.heroMeta(for: player.heroID)?.nameZh ?? "#\(player.heroID)"
+        let name = AssetLoader.shared.heroMeta(for: player.heroID)?.name ?? "#\(player.heroID)"
 
         Group {
             if let image = AssetLoader.shared.heroVerticalImage(heroID: player.heroID) {
@@ -92,7 +92,7 @@ private struct HeroPortrait: View {
         .saturation(player.isUser ? 1 : 0.72)
         .opacity(player.isUser ? 1 : 0.82)
         .help("\(name) · \(player.kdaText) · Lv.\(player.level)")
-        .accessibilityLabel(player.isUser ? "我的英雄 \(name)" : name)
+        .accessibilityLabel(player.isUser ? Text("My hero, \(name)") : Text(verbatim: name))
     }
 }
 
@@ -113,7 +113,7 @@ struct ItemThumbView: View {
         }
         .frame(width: width, height: height)
         .clipShape(RoundedRectangle(cornerRadius: width * 0.09, style: .continuous))
-        .help(itemID > 0 ? AssetLoader.shared.itemMeta(for: itemID)?.nameEn ?? "#\(itemID)" : "")
+        .help(itemID > 0 ? AssetLoader.shared.itemMeta(for: itemID)?.name ?? "#\(itemID)" : "")
     }
 }
 

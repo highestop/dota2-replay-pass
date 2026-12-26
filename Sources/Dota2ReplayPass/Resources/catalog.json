@@ -901,2612 +901,3134 @@
     {
       "id": 208,
       "slug": "abyssal_blade",
-      "nameEn": "Abyssal Blade"
+      "nameEn": "Abyssal Blade",
+      "nameZh": "深渊之刃"
     },
     {
       "id": 117,
       "slug": "aegis",
-      "nameEn": "Aegis of the Immortal"
+      "nameEn": "Aegis of the Immortal",
+      "nameZh": "不朽之守护"
     },
     {
       "id": 256,
       "slug": "aeon_disk",
-      "nameEn": "Aeon Disk"
+      "nameEn": "Aeon Disk",
+      "nameZh": "永恒之盘"
     },
     {
       "id": 232,
       "slug": "aether_lens",
-      "nameEn": "Aether Lens"
+      "nameEn": "Aether Lens",
+      "nameZh": "以太透镜"
     },
     {
       "id": 609,
       "slug": "aghanims_shard",
-      "nameEn": "Aghanim's Shard"
+      "nameEn": "Aghanim's Shard",
+      "nameZh": "阿哈利姆魔晶"
     },
     {
       "id": 725,
       "slug": "aghanims_shard_roshan",
-      "nameEn": "Aghanim's Shard - Consumable"
+      "nameEn": "Aghanim's Shard - Consumable",
+      "nameZh": "阿哈利姆魔晶 - 消耗品"
     },
     {
       "id": 1156,
       "slug": "ancient_guardian",
-      "nameEn": "Ancient Guardian"
+      "nameEn": "Ancient Guardian",
+      "nameZh": "遗迹守护者"
     },
     {
       "id": 185,
       "slug": "ancient_janggo",
-      "nameEn": "Drum of Endurance"
+      "nameEn": "Drum of Endurance",
+      "nameZh": "韧鼓"
     },
     {
       "id": 1808,
       "slug": "angels_demise",
-      "nameEn": "Khanda"
+      "nameEn": "Khanda",
+      "nameZh": "绝刃"
     },
     {
       "id": 366,
       "slug": "apex",
-      "nameEn": "Apex"
+      "nameEn": "Apex",
+      "nameZh": "极"
     },
     {
       "id": 604,
       "slug": "arcane_blink",
-      "nameEn": "Arcane Blink"
+      "nameEn": "Arcane Blink",
+      "nameZh": "秘奥闪光"
     },
     {
       "id": 180,
       "slug": "arcane_boots",
-      "nameEn": "Arcane Boots"
+      "nameEn": "Arcane Boots",
+      "nameZh": "奥术鞋"
     },
     {
       "id": 349,
       "slug": "arcane_ring",
-      "nameEn": "Arcane Ring"
+      "nameEn": "Arcane Ring",
+      "nameZh": "奥术指环"
     },
     {
       "id": 151,
       "slug": "armlet",
-      "nameEn": "Armlet of Mordiggian"
+      "nameEn": "Armlet of Mordiggian",
+      "nameZh": "莫尔迪基安的臂章"
     },
     {
       "id": 825,
       "slug": "ascetic_cap",
-      "nameEn": "Ascetic's Cap"
+      "nameEn": "Ascetic's Cap",
+      "nameZh": "简朴短帽"
     },
     {
       "id": 1717,
       "slug": "ash_legion_shield",
-      "nameEn": "Ash Legion Shield"
+      "nameEn": "Ash Legion Shield",
+      "nameZh": "余烬军团战盾"
     },
     {
       "id": 112,
       "slug": "assault",
-      "nameEn": "Assault Cuirass"
+      "nameEn": "Assault Cuirass",
+      "nameZh": "强袭胸甲"
     },
     {
       "id": 1160,
       "slug": "avianas_feather",
-      "nameEn": "Aviana's Feather"
+      "nameEn": "Aviana's Feather",
+      "nameZh": "艾维娜之羽"
     },
     {
       "id": 367,
       "slug": "ballista",
-      "nameEn": "Ballista"
+      "nameEn": "Ballista",
+      "nameZh": "弩炮"
     },
     {
       "id": 1917,
       "slug": "balmhook",
-      "nameEn": "Balmhook"
+      "nameEn": "Balmhook",
+      "nameZh": "镇痛之钩"
     },
     {
       "id": 143,
       "slug": "basher",
-      "nameEn": "Skull Basher"
+      "nameEn": "Skull Basher",
+      "nameZh": "碎颅锤"
     },
     {
       "id": 17,
       "slug": "belt_of_strength",
-      "nameEn": "Belt of Strength"
+      "nameEn": "Belt of Strength",
+      "nameZh": "力量腰带"
     },
     {
       "id": 1881,
       "slug": "berserkers_hood",
-      "nameEn": "Berserker's Hood"
+      "nameEn": "Berserker's Hood",
+      "nameZh": "狂战士头巾"
     },
     {
       "id": 1953,
       "slug": "berserkers_sabatons",
-      "nameEn": "Sabatons of Mordiggian"
+      "nameEn": "Sabatons of Mordiggian",
+      "nameZh": "莫尔迪基安的护足"
     },
     {
       "id": 145,
       "slug": "bfury",
-      "nameEn": "Battle Fury"
+      "nameEn": "Battle Fury",
+      "nameZh": "狂战斧"
     },
     {
       "id": 1440,
       "slug": "black_grimoire",
-      "nameEn": "Black Grimoire\\n(Warlock)"
+      "nameEn": "Black Grimoire\\n(Warlock)",
+      "nameZh": "Black Grimoire\n(Warlock)"
     },
     {
       "id": 116,
       "slug": "black_king_bar",
-      "nameEn": "Black King Bar"
+      "nameEn": "Black King Bar",
+      "nameZh": "黑皇杖"
     },
     {
       "id": 834,
       "slug": "black_powder_bag",
-      "nameEn": "Blast Rig"
+      "nameEn": "Blast Rig",
+      "nameZh": "雷火弹"
     },
     {
       "id": 127,
       "slug": "blade_mail",
-      "nameEn": "Blade Mail"
+      "nameEn": "Blade Mail",
+      "nameZh": "刃甲"
     },
     {
       "id": 22,
       "slug": "blade_of_alacrity",
-      "nameEn": "Blade of Alacrity"
+      "nameEn": "Blade of Alacrity",
+      "nameZh": "欢欣之刃"
     },
     {
       "id": 2,
       "slug": "blades_of_attack",
-      "nameEn": "Blades of Attack"
+      "nameEn": "Blades of Attack",
+      "nameZh": "攻击之爪"
     },
     {
       "id": 240,
       "slug": "blight_stone",
-      "nameEn": "Orb of Blight"
+      "nameEn": "Orb of Blight",
+      "nameZh": "枯萎之珠"
     },
     {
       "id": 1,
       "slug": "blink",
-      "nameEn": "Blink Dagger"
+      "nameEn": "Blink Dagger",
+      "nameZh": "闪烁匕首"
     },
     {
       "id": 485,
       "slug": "blitz_knuckles",
-      "nameEn": "Blitz Knuckles"
+      "nameEn": "Blitz Knuckles",
+      "nameZh": "闪电指套"
     },
     {
       "id": 1123,
       "slug": "blood_grenade",
-      "nameEn": "Blood Grenade"
+      "nameEn": "Blood Grenade",
+      "nameZh": "血腥榴弹"
     },
     {
       "id": 1942,
       "slug": "bloodslinger",
-      "nameEn": "Bloodslinger"
+      "nameEn": "Bloodslinger",
+      "nameZh": "血腥投带"
     },
     {
       "id": 121,
       "slug": "bloodstone",
-      "nameEn": "Bloodstone"
+      "nameEn": "Bloodstone",
+      "nameZh": "血精石"
     },
     {
       "id": 250,
       "slug": "bloodthorn",
-      "nameEn": "Bloodthorn"
+      "nameEn": "Bloodthorn",
+      "nameZh": "血棘"
     },
     {
       "id": 677,
       "slug": "book_of_shadows",
-      "nameEn": "Book of Shadows"
+      "nameEn": "Book of Shadows",
+      "nameZh": "暗影邪典"
     },
     {
       "id": 29,
       "slug": "boots",
-      "nameEn": "Boots of Speed"
+      "nameEn": "Boots of Speed",
+      "nameZh": "速度之靴"
     },
     {
       "id": 931,
       "slug": "boots_of_bearing",
-      "nameEn": "Boots of Bearing"
+      "nameEn": "Boots of Bearing",
+      "nameZh": "宽容之靴"
     },
     {
       "id": 18,
       "slug": "boots_of_elves",
-      "nameEn": "Band of Elvenskin"
+      "nameEn": "Band of Elvenskin",
+      "nameZh": "精灵布带"
     },
     {
       "id": 41,
       "slug": "bottle",
-      "nameEn": "Bottle"
+      "nameEn": "Bottle",
+      "nameZh": "魔瓶"
     },
     {
       "id": 1000,
       "slug": "bottomless_chalice",
-      "nameEn": "bottomless_chalice"
+      "nameEn": "bottomless_chalice",
+      "nameZh": "bottomless_chalice"
     },
     {
       "id": 73,
       "slug": "bracer",
-      "nameEn": "Bracer"
+      "nameEn": "Bracer",
+      "nameZh": "护腕"
     },
     {
       "id": 16,
       "slug": "branches",
-      "nameEn": "Iron Branch"
+      "nameEn": "Iron Branch",
+      "nameZh": "铁树枝干"
     },
     {
       "id": 1916,
       "slug": "brick",
-      "nameEn": "Brick"
+      "nameEn": "Brick",
+      "nameZh": "板砖"
     },
     {
       "id": 3,
       "slug": "broadsword",
-      "nameEn": "Broadsword"
+      "nameEn": "Broadsword",
+      "nameZh": "阔剑"
     },
     {
       "id": 355,
       "slug": "broom_handle",
-      "nameEn": "Broom Handle"
+      "nameEn": "Broom Handle",
+      "nameZh": "扫帚柄"
     },
     {
       "id": 86,
       "slug": "buckler",
-      "nameEn": "Buckler"
+      "nameEn": "Buckler",
+      "nameZh": "玄冥盾牌"
     },
     {
       "id": 680,
       "slug": "bullwhip",
-      "nameEn": "Bullwhip"
+      "nameEn": "Bullwhip",
+      "nameZh": "凌厉长鞭"
     },
     {
       "id": 139,
       "slug": "butterfly",
-      "nameEn": "Butterfly"
+      "nameEn": "Butterfly",
+      "nameZh": "蝴蝶"
     },
     {
       "id": 1955,
       "slug": "caduceus",
-      "nameEn": "Caduceus"
+      "nameEn": "Caduceus",
+      "nameZh": "双蛇杖"
     },
     {
       "id": 1801,
       "slug": "caster_rapier",
-      "nameEn": "caster_rapier"
+      "nameEn": "caster_rapier",
+      "nameZh": "caster_rapier"
     },
     {
       "id": 676,
       "slug": "ceremonial_robe",
-      "nameEn": "Ceremonial Robe"
+      "nameEn": "Ceremonial Robe",
+      "nameZh": "祭礼长袍"
     },
     {
       "id": 4,
       "slug": "chainmail",
-      "nameEn": "Chainmail"
+      "nameEn": "Chainmail",
+      "nameZh": "锁子甲"
     },
     {
       "id": 1872,
       "slug": "chasm_stone",
-      "nameEn": "Chasm Stone"
+      "nameEn": "Chasm Stone",
+      "nameZh": "裂隙之石"
     },
     {
       "id": 33,
       "slug": "cheese",
-      "nameEn": "Cheese"
+      "nameEn": "Cheese",
+      "nameZh": "奶酪"
     },
     {
       "id": 565,
       "slug": "chipped_vest",
-      "nameEn": "Chipped Vest"
+      "nameEn": "Chipped Vest",
+      "nameZh": "碎裂背心"
     },
     {
       "id": 20,
       "slug": "circlet",
-      "nameEn": "Circlet"
+      "nameEn": "Circlet",
+      "nameZh": "圆环"
     },
     {
       "id": 38,
       "slug": "clarity",
-      "nameEn": "Clarity"
+      "nameEn": "Clarity",
+      "nameZh": "净化药水"
     },
     {
       "id": 1884,
       "slug": "claszian_timepiece",
-      "nameEn": "Claszian Timepiece"
+      "nameEn": "Claszian Timepiece",
+      "nameZh": "超维视界怀表"
     },
     {
       "id": 5,
       "slug": "claymore",
-      "nameEn": "Claymore"
+      "nameEn": "Claymore",
+      "nameZh": "大剑"
     },
     {
       "id": 31,
       "slug": "cloak",
-      "nameEn": "Cloak"
+      "nameEn": "Cloak",
+      "nameZh": "抗魔斗篷"
     },
     {
       "id": 574,
       "slug": "cloak_of_flames",
-      "nameEn": "Cloak of Flames"
+      "nameEn": "Cloak of Flames",
+      "nameZh": "火焰斗篷"
     },
     {
       "id": 360,
       "slug": "clumsy_net",
-      "nameEn": "Clumsy Net"
+      "nameEn": "Clumsy Net",
+      "nameZh": "笨拙渔网"
     },
     {
       "id": 1864,
       "slug": "conjurers_catalyst",
-      "nameEn": "Conjurer's Catalyst"
+      "nameEn": "Conjurer's Catalyst",
+      "nameZh": "咒术师触媒"
     },
     {
       "id": 1854,
       "slug": "consecrated_wraps",
-      "nameEn": "Consecrated Wraps"
+      "nameEn": "Consecrated Wraps",
+      "nameZh": "圣化护服"
     },
     {
       "id": 1125,
       "slug": "cornucopia",
-      "nameEn": "Cornucopia"
+      "nameEn": "Cornucopia",
+      "nameZh": "丰饶之环"
     },
     {
       "id": 45,
       "slug": "courier",
-      "nameEn": "Animal Courier"
+      "nameEn": "Animal Courier",
+      "nameZh": "动物信使"
     },
     {
       "id": 298,
       "slug": "craggy_coat",
-      "nameEn": "Craggy Coat"
+      "nameEn": "Craggy Coat",
+      "nameZh": "崎岖外衣"
     },
     {
       "id": 1856,
       "slug": "crellas_crozier",
-      "nameEn": "Crella's Crozier"
+      "nameEn": "Crella's Crozier",
+      "nameZh": "克莱拉牧杖"
     },
     {
       "id": 242,
       "slug": "crimson_guard",
-      "nameEn": "Crimson Guard"
+      "nameEn": "Crimson Guard",
+      "nameZh": "赤红甲"
     },
     {
       "id": 1601,
       "slug": "crippling_crossbow",
-      "nameEn": "Crippling Crossbow"
+      "nameEn": "Crippling Crossbow",
+      "nameZh": "致残之弩"
     },
     {
       "id": 261,
       "slug": "crown",
-      "nameEn": "Crown"
+      "nameEn": "Crown",
+      "nameZh": "王冠"
     },
     {
       "id": 100,
       "slug": "cyclone",
-      "nameEn": "Eul's Scepter of Divinity"
+      "nameEn": "Eul's Scepter of Divinity",
+      "nameZh": "Eul的神圣法杖"
     },
     {
       "id": 1077,
       "slug": "dagger_of_ristul",
-      "nameEn": "Dagger of Ristul"
+      "nameEn": "Dagger of Ristul",
+      "nameZh": "瑞斯图尔尖匕"
     },
     {
       "id": 104,
       "slug": "dagon",
-      "nameEn": "Dagon"
+      "nameEn": "Dagon",
+      "nameZh": "达贡之神力"
     },
     {
       "id": 201,
       "slug": "dagon_2",
-      "nameEn": "Dagon"
+      "nameEn": "Dagon",
+      "nameZh": "达贡之神力"
     },
     {
       "id": 202,
       "slug": "dagon_3",
-      "nameEn": "Dagon"
+      "nameEn": "Dagon",
+      "nameZh": "达贡之神力"
     },
     {
       "id": 203,
       "slug": "dagon_4",
-      "nameEn": "Dagon"
+      "nameEn": "Dagon",
+      "nameZh": "达贡之神力"
     },
     {
       "id": 204,
       "slug": "dagon_5",
-      "nameEn": "Dagon"
+      "nameEn": "Dagon",
+      "nameZh": "达贡之神力"
     },
     {
       "id": 2190,
       "slug": "dandelion_amulet",
-      "nameEn": "Dandelion Amulet"
+      "nameEn": "Dandelion Amulet",
+      "nameZh": "蒲公英护符"
     },
     {
       "id": 950,
       "slug": "defiant_shell",
-      "nameEn": "Defiant Shell"
+      "nameEn": "Defiant Shell",
+      "nameZh": "不羁甲壳"
     },
     {
       "id": 51,
       "slug": "demon_edge",
-      "nameEn": "Demon Edge"
+      "nameEn": "Demon Edge",
+      "nameZh": "恶魔刀锋"
     },
     {
       "id": 370,
       "slug": "demonicon",
-      "nameEn": "Book of the Dead"
+      "nameEn": "Book of the Dead",
+      "nameZh": "冥灵书"
     },
     {
       "id": 168,
       "slug": "desolator",
-      "nameEn": "Desolator"
+      "nameEn": "Desolator",
+      "nameZh": "黯灭"
     },
     {
       "id": 1806,
       "slug": "devastator",
-      "nameEn": "Parasma"
+      "nameEn": "Parasma",
+      "nameZh": "圣斧"
     },
     {
       "id": 1642,
       "slug": "dezun_bloodrite",
-      "nameEn": "Dezun Bloodrite"
+      "nameEn": "Dezun Bloodrite",
+      "nameZh": "德尊血式"
     },
     {
       "id": 1122,
       "slug": "diadem",
-      "nameEn": "Diadem"
+      "nameEn": "Diadem",
+      "nameZh": "宝冕"
     },
     {
       "id": 174,
       "slug": "diffusal_blade",
-      "nameEn": "Diffusal Blade"
+      "nameEn": "Diffusal Blade",
+      "nameZh": "净魂之刃"
     },
     {
       "id": 196,
       "slug": "diffusal_blade_2",
-      "nameEn": "Diffusal Blade"
+      "nameEn": "Diffusal Blade",
+      "nameZh": "Diffusal Blade"
     },
     {
       "id": 1097,
       "slug": "disperser",
-      "nameEn": "Disperser"
+      "nameEn": "Disperser",
+      "nameZh": "散魂剑"
     },
     {
       "id": 1644,
       "slug": "divine_regalia",
-      "nameEn": "Divine Regalia"
+      "nameEn": "Divine Regalia",
+      "nameZh": "天赐华冠"
     },
     {
       "id": 1645,
       "slug": "divine_regalia_broken",
-      "nameEn": "Disgraced Regalia"
+      "nameEn": "Disgraced Regalia",
+      "nameZh": "失节华冠"
     },
     {
       "id": 1638,
       "slug": "dormant_curio",
-      "nameEn": "Dormant Curio"
+      "nameEn": "Dormant Curio",
+      "nameZh": "休眠珍品"
     },
     {
       "id": 1803,
       "slug": "doubloon",
-      "nameEn": "Doubloon"
+      "nameEn": "Doubloon",
+      "nameZh": "双面币"
     },
     {
       "id": 236,
       "slug": "dragon_lance",
-      "nameEn": "Dragon Lance"
+      "nameEn": "Dragon Lance",
+      "nameZh": "魔龙枪"
     },
     {
       "id": 358,
       "slug": "dragon_scale",
-      "nameEn": "Dragon Scale"
+      "nameEn": "Dragon Scale",
+      "nameZh": "炎龙之鳞"
     },
     {
       "id": 2097,
       "slug": "duelist_gloves",
-      "nameEn": "Duelist Gloves"
+      "nameEn": "Duelist Gloves",
+      "nameZh": "决斗家手套"
     },
     {
       "id": 40,
       "slug": "dust",
-      "nameEn": "Dust of Appearance"
+      "nameEn": "Dust of Appearance",
+      "nameZh": "显影之尘"
     },
     {
       "id": 52,
       "slug": "eagle",
-      "nameEn": "Eaglesong"
+      "nameEn": "Eaglesong",
+      "nameZh": "鹰歌弓"
     },
     {
       "id": 252,
       "slug": "echo_sabre",
-      "nameEn": "Echo Sabre"
+      "nameEn": "Echo Sabre",
+      "nameZh": "回音战刃"
     },
     {
       "id": 1850,
       "slug": "eldwurms_edda",
-      "nameEn": "Eldwurm's Edda"
+      "nameEn": "Eldwurm's Edda",
+      "nameZh": "古龙诗集"
     },
     {
       "id": 302,
       "slug": "elixer",
-      "nameEn": "Elixir"
+      "nameEn": "Elixir",
+      "nameZh": "万灵药水"
     },
     {
       "id": 573,
       "slug": "elven_tunic",
-      "nameEn": "Elven Tunic"
+      "nameEn": "Elven Tunic",
+      "nameZh": "精灵外衣"
     },
     {
       "id": 216,
       "slug": "enchanted_mango",
-      "nameEn": "Enchanted Mango"
+      "nameEn": "Enchanted Mango",
+      "nameZh": "魔法芒果"
     },
     {
       "id": 361,
       "slug": "enchanted_quiver",
-      "nameEn": "Enchanted Quiver"
+      "nameEn": "Enchanted Quiver",
+      "nameZh": "魔力箭袋"
     },
     {
       "id": 1862,
       "slug": "enchanters_bauble",
-      "nameEn": "Enchanter's Bauble"
+      "nameEn": "Enchanter's Bauble",
+      "nameZh": "附魔师之椟"
     },
     {
       "id": 59,
       "slug": "energy_booster",
-      "nameEn": "Energy Booster"
+      "nameEn": "Energy Booster",
+      "nameZh": "能量之球"
     },
     {
       "id": 1584,
       "slug": "enhancement_alert",
-      "nameEn": "Alert"
+      "nameEn": "Alert",
+      "nameZh": "警觉"
     },
     {
       "id": 1581,
       "slug": "enhancement_audacious",
-      "nameEn": "Audacious"
+      "nameEn": "Audacious",
+      "nameZh": "冒险"
     },
     {
       "id": 1590,
       "slug": "enhancement_boundless",
-      "nameEn": "Boundless"
+      "nameEn": "Boundless",
+      "nameZh": "无边"
     },
     {
       "id": 1585,
       "slug": "enhancement_brawny",
-      "nameEn": "Brawny"
+      "nameEn": "Brawny",
+      "nameZh": "壮实"
     },
     {
       "id": 1589,
       "slug": "enhancement_crude",
-      "nameEn": "Crude"
+      "nameEn": "Crude",
+      "nameZh": "粗暴"
     },
     {
       "id": 1651,
       "slug": "enhancement_curious",
-      "nameEn": "Unleashed"
+      "nameEn": "Unleashed",
+      "nameZh": "觉醒"
     },
     {
       "id": 1648,
       "slug": "enhancement_dominant",
-      "nameEn": "Dominant"
+      "nameEn": "Dominant",
+      "nameZh": "专横"
     },
     {
       "id": 1596,
       "slug": "enhancement_evolved",
-      "nameEn": "Evolved"
+      "nameEn": "Evolved",
+      "nameZh": "进化"
     },
     {
       "id": 1587,
       "slug": "enhancement_feverish",
-      "nameEn": "Feverish"
+      "nameEn": "Feverish",
+      "nameZh": "狂热"
     },
     {
       "id": 1647,
       "slug": "enhancement_fierce",
-      "nameEn": "Fierce"
+      "nameEn": "Fierce",
+      "nameZh": "凶猛"
     },
     {
       "id": 1588,
       "slug": "enhancement_fleetfooted",
-      "nameEn": "Fleetfooted"
+      "nameEn": "Fleetfooted",
+      "nameZh": "捷足"
     },
     {
       "id": 1593,
       "slug": "enhancement_greedy",
-      "nameEn": "Greedy"
+      "nameEn": "Greedy",
+      "nameZh": "贪婪"
     },
     {
       "id": 1866,
       "slug": "enhancement_hulking",
-      "nameEn": "Hulking"
+      "nameEn": "Hulking",
+      "nameZh": "笨重"
     },
     {
       "id": 1595,
       "slug": "enhancement_keen_eyed",
-      "nameEn": "Keen-eyed"
+      "nameEn": "Keen-eyed",
+      "nameZh": "犀利"
     },
     {
       "id": 1867,
       "slug": "enhancement_manic",
-      "nameEn": "Manic"
+      "nameEn": "Manic",
+      "nameZh": "癫狂"
     },
     {
       "id": 1583,
       "slug": "enhancement_mystical",
-      "nameEn": "Mystical"
+      "nameEn": "Mystical",
+      "nameZh": "神秘"
     },
     {
       "id": 1874,
       "slug": "enhancement_nimble",
-      "nameEn": "Nimble"
+      "nameEn": "Nimble",
+      "nameZh": "轻快"
     },
     {
       "id": 1577,
       "slug": "enhancement_quickened",
-      "nameEn": "Quickened"
+      "nameEn": "Quickened",
+      "nameZh": "迅速"
     },
     {
       "id": 1649,
       "slug": "enhancement_restorative",
-      "nameEn": "Restorative"
+      "nameEn": "Restorative",
+      "nameZh": "滋补"
     },
     {
       "id": 1650,
       "slug": "enhancement_thick",
-      "nameEn": "Thick"
+      "nameEn": "Thick",
+      "nameZh": "厚重"
     },
     {
       "id": 1592,
       "slug": "enhancement_timeless",
-      "nameEn": "Timeless"
+      "nameEn": "Timeless",
+      "nameZh": "永恒"
     },
     {
       "id": 1597,
       "slug": "enhancement_titanic",
-      "nameEn": "Titanic"
+      "nameEn": "Titanic",
+      "nameZh": "巨神"
     },
     {
       "id": 1586,
       "slug": "enhancement_tough",
-      "nameEn": "Tough"
+      "nameEn": "Tough",
+      "nameZh": "坚强"
     },
     {
       "id": 1594,
       "slug": "enhancement_vampiric",
-      "nameEn": "Vampiric"
+      "nameEn": "Vampiric",
+      "nameZh": "吸血鬼"
     },
     {
       "id": 1576,
       "slug": "enhancement_vast",
-      "nameEn": "Vast"
+      "nameEn": "Vast",
+      "nameZh": "高远"
     },
     {
       "id": 1865,
       "slug": "enhancement_vital",
-      "nameEn": "Vital"
+      "nameEn": "Vital",
+      "nameZh": "活力"
     },
     {
       "id": 1591,
       "slug": "enhancement_wise",
-      "nameEn": "Wise"
+      "nameEn": "Wise",
+      "nameZh": "睿智"
     },
     {
       "id": 1852,
       "slug": "essence_distiller",
-      "nameEn": "Essence Distiller"
+      "nameEn": "Essence Distiller",
+      "nameZh": "精之灵器"
     },
     {
       "id": 359,
       "slug": "essence_ring",
-      "nameEn": "Essence Ring"
+      "nameEn": "Essence Ring",
+      "nameZh": "精华指环"
     },
     {
       "id": 692,
       "slug": "eternal_shroud",
-      "nameEn": "Eternal Shroud"
+      "nameEn": "Eternal Shroud",
+      "nameZh": "永世法衣"
     },
     {
       "id": 176,
       "slug": "ethereal_blade",
-      "nameEn": "Ethereal Blade"
+      "nameEn": "Ethereal Blade",
+      "nameZh": "虚灵之刃"
     },
     {
       "id": 374,
       "slug": "ex_machina",
-      "nameEn": "Ex Machina"
+      "nameEn": "Ex Machina",
+      "nameZh": "机械之心"
     },
     {
       "id": 990,
       "slug": "eye_of_the_vizier",
-      "nameEn": "Eye of the Vizier"
+      "nameEn": "Eye of the Vizier",
+      "nameZh": "维齐尔之眼"
     },
     {
       "id": 375,
       "slug": "faded_broach",
-      "nameEn": "Faded Broach"
+      "nameEn": "Faded Broach",
+      "nameZh": "暗淡胸针"
     },
     {
       "id": 237,
       "slug": "faerie_fire",
-      "nameEn": "Faerie Fire"
+      "nameEn": "Faerie Fire",
+      "nameZh": "仙灵之火"
     },
     {
       "id": 596,
       "slug": "falcon_blade",
-      "nameEn": "Falcon Blade"
+      "nameEn": "Falcon Blade",
+      "nameZh": "猎鹰战刃"
     },
     {
       "id": 371,
       "slug": "fallen_sky",
-      "nameEn": "Fallen Sky"
+      "nameEn": "Fallen Sky",
+      "nameZh": "天崩"
     },
     {
       "id": 4204,
       "slug": "famango",
-      "nameEn": "Healing Lotus"
+      "nameEn": "Healing Lotus",
+      "nameZh": "疗伤莲花"
     },
     {
       "id": 39,
       "slug": "flask",
-      "nameEn": "Healing Salve"
+      "nameEn": "Healing Salve",
+      "nameZh": "治疗药膏"
     },
     {
       "id": 1721,
       "slug": "flayers_bota",
-      "nameEn": "Flayer's Bota"
+      "nameEn": "Flayer's Bota",
+      "nameZh": "剥皮血囊"
     },
     {
       "id": 335,
       "slug": "flicker",
-      "nameEn": "Flicker"
+      "nameEn": "Flicker",
+      "nameZh": "闪灵"
     },
     {
       "id": 593,
       "slug": "fluffy_hat",
-      "nameEn": "Fluffy Hat"
+      "nameEn": "Fluffy Hat",
+      "nameZh": "毛毛帽"
     },
     {
       "id": 286,
       "slug": "flying_courier",
-      "nameEn": "Flying Courier"
+      "nameEn": "Flying Courier",
+      "nameZh": "飞行信使"
     },
     {
       "id": 1869,
       "slug": "foragers_health",
-      "nameEn": "Vital Toadstool"
+      "nameEn": "Vital Toadstool",
+      "nameZh": "活力伞菌"
     },
     {
       "id": 1868,
       "slug": "foragers_kit",
-      "nameEn": "Forager's Kit"
+      "nameEn": "Forager's Kit",
+      "nameZh": "采菌套具"
     },
     {
       "id": 1871,
       "slug": "foragers_mana",
-      "nameEn": "Tomo'kan Ringcap"
+      "nameEn": "Tomo'kan Ringcap",
+      "nameZh": "托莫干伞盖"
     },
     {
       "id": 1870,
       "slug": "foragers_stats",
-      "nameEn": "Ironwood Nut"
+      "nameEn": "Ironwood Nut",
+      "nameZh": "铁树坚果"
     },
     {
       "id": 291,
       "slug": "force_boots",
-      "nameEn": "Force Boots"
+      "nameEn": "Force Boots",
+      "nameZh": "原力鞋"
     },
     {
       "id": 829,
       "slug": "force_field",
-      "nameEn": "Arcanist's Armor"
+      "nameEn": "Arcanist's Armor",
+      "nameZh": "秘术师铠甲"
     },
     {
       "id": 102,
       "slug": "force_staff",
-      "nameEn": "Force Staff"
+      "nameEn": "Force Staff",
+      "nameZh": "原力法杖"
     },
     {
       "id": 1652,
       "slug": "furion_gold_bag",
-      "nameEn": "Bag of Gold"
+      "nameEn": "Bag of Gold",
+      "nameZh": "金袋"
     },
     {
       "id": 313,
       "slug": "fusion_rune",
-      "nameEn": "Fusion Rune"
+      "nameEn": "Fusion Rune",
+      "nameZh": "聚合神符"
     },
     {
       "id": 1602,
       "slug": "gale_guard",
-      "nameEn": "Gale Guard"
+      "nameEn": "Gale Guard",
+      "nameZh": "烈风护体"
     },
     {
       "id": 13,
       "slug": "gauntlets",
-      "nameEn": "Gauntlets of Strength"
+      "nameEn": "Gauntlets of Strength",
+      "nameZh": "力量手套"
     },
     {
       "id": 30,
       "slug": "gem",
-      "nameEn": "Gem of True Sight"
+      "nameEn": "Gem of True Sight",
+      "nameZh": "真视宝石"
     },
     {
       "id": 37,
       "slug": "ghost",
-      "nameEn": "Ghost Scepter"
+      "nameEn": "Ghost Scepter",
+      "nameZh": "幽魂权杖"
     },
     {
       "id": 1643,
       "slug": "giant_maul",
-      "nameEn": "Giant's Maul"
+      "nameEn": "Giant's Maul",
+      "nameZh": "巨人之槌"
     },
     {
       "id": 678,
       "slug": "giants_ring",
-      "nameEn": "Giant's Ring"
+      "nameEn": "Giant's Ring",
+      "nameZh": "巨人之戒"
     },
     {
       "id": 254,
       "slug": "glimmer_cape",
-      "nameEn": "Glimmer Cape"
+      "nameEn": "Glimmer Cape",
+      "nameZh": "微光披风"
     },
     {
       "id": 25,
       "slug": "gloves",
-      "nameEn": "Gloves of Haste"
+      "nameEn": "Gloves of Haste",
+      "nameZh": "加速手套"
     },
     {
       "id": 2193,
       "slug": "gossamer_cape",
-      "nameEn": "Gossamer Cape"
+      "nameEn": "Gossamer Cape",
+      "nameZh": "蛛丝斗篷"
     },
     {
       "id": 4205,
       "slug": "great_famango",
-      "nameEn": "Great Healing Lotus"
+      "nameEn": "Great Healing Lotus",
+      "nameZh": "大疗伤莲花"
     },
     {
       "id": 141,
       "slug": "greater_crit",
-      "nameEn": "Daedalus"
+      "nameEn": "Daedalus",
+      "nameZh": "代达罗斯之殇"
     },
     {
       "id": 299,
       "slug": "greater_faerie_fire",
-      "nameEn": "Greater Faerie Fire"
+      "nameEn": "Greater Faerie Fire",
+      "nameZh": "高级仙灵之火"
     },
     {
       "id": 4206,
       "slug": "greater_famango",
-      "nameEn": "Greater Healing Lotus"
+      "nameEn": "Greater Healing Lotus",
+      "nameZh": "巨大疗伤莲花"
     },
     {
       "id": 295,
       "slug": "greater_mango",
-      "nameEn": "greater_mango"
+      "nameEn": "greater_mango",
+      "nameZh": "greater_mango"
     },
     {
       "id": 1441,
       "slug": "grisgris",
-      "nameEn": "Gris-Gris"
+      "nameEn": "Gris-Gris",
+      "nameZh": "驱邪护符"
     },
     {
       "id": 288,
       "slug": "grove_bow",
-      "nameEn": "Grove Bow"
+      "nameEn": "Grove Bow",
+      "nameZh": "林野长弓"
     },
     {
       "id": 231,
       "slug": "guardian_greaves",
-      "nameEn": "Guardian Greaves"
+      "nameEn": "Guardian Greaves",
+      "nameZh": "卫士胫甲"
     },
     {
       "id": 1466,
       "slug": "gungir",
-      "nameEn": "Gleipnir"
+      "nameEn": "Gleipnir",
+      "nameZh": "缚灵索"
     },
     {
       "id": 1603,
       "slug": "gunpowder_gauntlets",
-      "nameEn": "Gunpowder Gauntlet"
+      "nameEn": "Gunpowder Gauntlet",
+      "nameZh": "火药手套"
     },
     {
       "id": 65,
       "slug": "hand_of_midas",
-      "nameEn": "Hand of Midas"
+      "nameEn": "Hand of Midas",
+      "nameZh": "迈达斯之手"
     },
     {
       "id": 1863,
       "slug": "harmonizer",
-      "nameEn": "Harmonizer"
+      "nameEn": "Harmonizer",
+      "nameZh": "协和"
     },
     {
       "id": 939,
       "slug": "harpoon",
-      "nameEn": "Harpoon"
+      "nameEn": "Harpoon",
+      "nameZh": "鱼叉"
     },
     {
       "id": 364,
       "slug": "havoc_hammer",
-      "nameEn": "Havoc Hammer"
+      "nameEn": "Havoc Hammer",
+      "nameZh": "浩劫巨锤"
     },
     {
       "id": 94,
       "slug": "headdress",
-      "nameEn": "Headdress"
+      "nameEn": "Headdress",
+      "nameZh": "恢复头巾"
     },
     {
       "id": 114,
       "slug": "heart",
-      "nameEn": "Heart of Tarrasque"
+      "nameEn": "Heart of Tarrasque",
+      "nameZh": "恐鳌之心"
     },
     {
       "id": 210,
       "slug": "heavens_halberd",
-      "nameEn": "Heaven's Halberd"
+      "nameEn": "Heaven's Halberd",
+      "nameZh": "天堂之戟"
     },
     {
       "id": 837,
       "slug": "heavy_blade",
-      "nameEn": "Witchbane"
+      "nameEn": "Witchbane",
+      "nameZh": "行巫之祸"
     },
     {
       "id": 6,
       "slug": "helm_of_iron_will",
-      "nameEn": "Helm of Iron Will"
+      "nameEn": "Helm of Iron Will",
+      "nameZh": "铁意头盔"
     },
     {
       "id": 164,
       "slug": "helm_of_the_dominator",
-      "nameEn": "Helm of the Dominator"
+      "nameEn": "Helm of the Dominator",
+      "nameZh": "支配头盔"
     },
     {
       "id": 1911,
       "slug": "helm_of_the_hivemind",
-      "nameEn": "Helm of the Hivemind"
+      "nameEn": "Helm of the Hivemind",
+      "nameZh": "虫巢思维头盔"
     },
     {
       "id": 635,
       "slug": "helm_of_the_overlord",
-      "nameEn": "Helm of the Overlord"
+      "nameEn": "Helm of the Overlord",
+      "nameZh": "统御头盔"
     },
     {
       "id": 327,
       "slug": "helm_of_the_undying",
-      "nameEn": "Helm of the Undying"
+      "nameEn": "Helm of the Undying",
+      "nameZh": "不朽尸王的头盔"
     },
     {
       "id": 269,
       "slug": "holy_locket",
-      "nameEn": "Holy Locket"
+      "nameEn": "Holy Locket",
+      "nameZh": "圣洁吊坠"
     },
     {
       "id": 131,
       "slug": "hood_of_defiance",
-      "nameEn": "Hood of Defiance"
+      "nameEn": "Hood of Defiance",
+      "nameZh": "挑战头巾"
     },
     {
       "id": 312,
       "slug": "horizon",
-      "nameEn": "horizon"
+      "nameEn": "horizon",
+      "nameZh": "horizon"
     },
     {
       "id": 1950,
       "slug": "horn_of_battle",
-      "nameEn": "Horn of Battle"
+      "nameEn": "Horn of Battle",
+      "nameZh": "战斗号角"
     },
     {
       "id": 1951,
       "slug": "horn_of_battle_greater",
-      "nameEn": "Greater Horn of Battle"
+      "nameEn": "Greater Horn of Battle",
+      "nameZh": "大战斗号角"
     },
     {
       "id": 263,
       "slug": "hurricane_pike",
-      "nameEn": "Hurricane Pike"
+      "nameEn": "Hurricane Pike",
+      "nameZh": "飓风长戟"
     },
     {
       "id": 1858,
       "slug": "hydras_breath",
-      "nameEn": "Hydra's Breath"
+      "nameEn": "Hydra's Breath",
+      "nameZh": "怪蛇之息"
     },
     {
       "id": 55,
       "slug": "hyperstone",
-      "nameEn": "Hyperstone"
+      "nameEn": "Hyperstone",
+      "nameZh": "振奋宝石"
     },
     {
       "id": 1720,
       "slug": "idol_of_screeauk",
-      "nameEn": "Idol of Scree'auk"
+      "nameEn": "Idol of Scree'auk",
+      "nameZh": "丝奎奥克神像"
     },
     {
       "id": 363,
       "slug": "illusionsts_cape",
-      "nameEn": "Illusionist's Cape"
+      "nameEn": "Illusionist's Cape",
+      "nameZh": "幻术师披风"
     },
     {
       "id": 334,
       "slug": "imp_claw",
-      "nameEn": "Imp Claw"
+      "nameEn": "Imp Claw",
+      "nameZh": "魔童之爪"
     },
     {
       "id": 265,
       "slug": "infused_raindrop",
-      "nameEn": "Infused Raindrops"
+      "nameEn": "Infused Raindrops",
+      "nameZh": "凝魂之露"
     },
     {
       "id": 152,
       "slug": "invis_sword",
-      "nameEn": "Shadow Blade"
+      "nameEn": "Shadow Blade",
+      "nameZh": "影刃"
     },
     {
       "id": 239,
       "slug": "iron_talon",
-      "nameEn": "Iron Talon"
+      "nameEn": "Iron Talon",
+      "nameZh": "寒铁钢爪"
     },
     {
       "id": 304,
       "slug": "ironwood_tree",
-      "nameEn": "Ironwood Tree"
+      "nameEn": "Ironwood Tree",
+      "nameZh": "铁树之木"
     },
     {
       "id": 7,
       "slug": "javelin",
-      "nameEn": "Javelin"
+      "nameEn": "Javelin",
+      "nameZh": "标枪"
     },
     {
       "id": 1640,
       "slug": "jidi_pollen_bag",
-      "nameEn": "Jidi Pollen Bag"
+      "nameEn": "Jidi Pollen Bag",
+      "nameZh": "基迪花粉袋"
     },
     {
       "id": 259,
       "slug": "kaya",
-      "nameEn": "Kaya"
+      "nameEn": "Kaya",
+      "nameZh": "慧光"
     },
     {
       "id": 273,
       "slug": "kaya_and_sange",
-      "nameEn": "Kaya and Sange"
+      "nameEn": "Kaya and Sange",
+      "nameZh": "散慧对剑"
     },
     {
       "id": 287,
       "slug": "keen_optic",
-      "nameEn": "Keen Optic"
+      "nameEn": "Keen Optic",
+      "nameZh": "基恩镜片"
     },
     {
       "id": 1637,
       "slug": "kobold_cup",
-      "nameEn": "Kobold Cup"
+      "nameEn": "Kobold Cup",
+      "nameZh": "狗头人酒杯"
     },
     {
       "id": 946,
       "slug": "lance_of_pursuit",
-      "nameEn": "Lance of Pursuit"
+      "nameEn": "Lance of Pursuit",
+      "nameZh": "追击之矛"
     },
     {
       "id": 149,
       "slug": "lesser_crit",
-      "nameEn": "Crystalys"
+      "nameEn": "Crystalys",
+      "nameZh": "水晶剑"
     },
     {
       "id": 26,
       "slug": "lifesteal",
-      "nameEn": "Morbid Mask"
+      "nameEn": "Morbid Mask",
+      "nameZh": "吸血面具"
     },
     {
       "id": 1167,
       "slug": "light_collector",
-      "nameEn": "Light Collector"
+      "nameEn": "Light Collector",
+      "nameZh": "集光器"
     },
     {
       "id": 226,
       "slug": "lotus_orb",
-      "nameEn": "Lotus Orb"
+      "nameEn": "Lotus Orb",
+      "nameZh": "清莲宝珠"
     },
     {
       "id": 1609,
       "slug": "madstone_bundle",
-      "nameEn": "Madstone Bundle"
+      "nameEn": "Madstone Bundle",
+      "nameZh": "狂石包"
     },
     {
       "id": 166,
       "slug": "maelstrom",
-      "nameEn": "Maelstrom"
+      "nameEn": "Maelstrom",
+      "nameZh": "漩涡"
     },
     {
       "id": 598,
       "slug": "mage_slayer",
-      "nameEn": "Mage Slayer"
+      "nameEn": "Mage Slayer",
+      "nameZh": "法师克星"
     },
     {
       "id": 34,
       "slug": "magic_stick",
-      "nameEn": "Magic Stick"
+      "nameEn": "Magic Stick",
+      "nameZh": "魔棒"
     },
     {
       "id": 36,
       "slug": "magic_wand",
-      "nameEn": "Magic Wand"
+      "nameEn": "Magic Wand",
+      "nameZh": "魔杖"
     },
     {
       "id": 1607,
       "slug": "magnifying_monocle",
-      "nameEn": "Magnifying Monocle"
+      "nameEn": "Magnifying Monocle",
+      "nameZh": "放大单片镜"
     },
     {
       "id": 1599,
       "slug": "mana_draught",
-      "nameEn": "Mana Draught"
+      "nameEn": "Mana Draught",
+      "nameZh": "魔力药水"
     },
     {
       "id": 328,
       "slug": "mango_tree",
-      "nameEn": "Mango Tree"
+      "nameEn": "Mango Tree",
+      "nameZh": "芒果树"
     },
     {
       "id": 147,
       "slug": "manta",
-      "nameEn": "Manta Style"
+      "nameEn": "Manta Style",
+      "nameZh": "幻影斧"
     },
     {
       "id": 15,
       "slug": "mantle",
-      "nameEn": "Mantle of Intelligence"
+      "nameEn": "Mantle of Intelligence",
+      "nameZh": "智力斗篷"
     },
     {
       "id": 2192,
       "slug": "martyrs_plate",
-      "nameEn": "Martyr's Plate"
+      "nameEn": "Martyr's Plate",
+      "nameZh": "烈士鳞甲"
     },
     {
       "id": 172,
       "slug": "mask_of_madness",
-      "nameEn": "Mask of Madness"
+      "nameEn": "Mask of Madness",
+      "nameZh": "疯狂面具"
     },
     {
       "id": 849,
       "slug": "mechanical_arm",
-      "nameEn": "mechanical_arm"
+      "nameEn": "mechanical_arm",
+      "nameZh": "mechanical_arm"
     },
     {
       "id": 187,
       "slug": "medallion_of_courage",
-      "nameEn": "Medallion of Courage"
+      "nameEn": "Medallion of Courage",
+      "nameZh": "勇气勋章"
     },
     {
       "id": 79,
       "slug": "mekansm",
-      "nameEn": "Mekansm"
+      "nameEn": "Mekansm",
+      "nameZh": "梅肯斯姆"
     },
     {
       "id": 1719,
       "slug": "metamorphic_mandible",
-      "nameEn": "Metamorphic Mandible"
+      "nameEn": "Metamorphic Mandible",
+      "nameZh": "变态上颚"
     },
     {
       "id": 223,
       "slug": "meteor_hammer",
-      "nameEn": "Meteor Hammer"
+      "nameEn": "Meteor Hammer",
+      "nameZh": "陨星锤"
     },
     {
       "id": 309,
       "slug": "mind_breaker",
-      "nameEn": "Mind Breaker"
+      "nameEn": "Mind Breaker",
+      "nameZh": "智灭"
     },
     {
       "id": 1610,
       "slug": "miniboss_minion_summoner",
-      "nameEn": "miniboss_minion_summoner"
+      "nameEn": "miniboss_minion_summoner",
+      "nameZh": "miniboss_minion_summoner"
     },
     {
       "id": 377,
       "slug": "minotaur_horn",
-      "nameEn": "Minotaur Horn"
+      "nameEn": "Minotaur Horn",
+      "nameZh": "恶牛角"
     },
     {
       "id": 301,
       "slug": "mirror_shield",
-      "nameEn": "Mirror Shield"
+      "nameEn": "Mirror Shield",
+      "nameZh": "神镜盾"
     },
     {
       "id": 828,
       "slug": "misericorde",
-      "nameEn": "Brigand's Blade"
+      "nameEn": "Brigand's Blade",
+      "nameZh": "飞贼之刃"
     },
     {
       "id": 8,
       "slug": "mithril_hammer",
-      "nameEn": "Mithril Hammer"
+      "nameEn": "Mithril Hammer",
+      "nameZh": "秘银锤"
     },
     {
       "id": 158,
       "slug": "mjollnir",
-      "nameEn": "Mjollnir"
+      "nameEn": "Mjollnir",
+      "nameZh": "雷神之锤"
     },
     {
       "id": 135,
       "slug": "monkey_king_bar",
-      "nameEn": "Monkey King Bar"
+      "nameEn": "Monkey King Bar",
+      "nameZh": "金箍棒"
     },
     {
       "id": 247,
       "slug": "moon_shard",
-      "nameEn": "Moon Shard"
+      "nameEn": "Moon Shard",
+      "nameZh": "银月之晶"
     },
     {
       "id": 1090,
       "slug": "muertas_gun",
-      "nameEn": "Mercy & Grace"
+      "nameEn": "Mercy & Grace",
+      "nameZh": "仁慈与恩泽"
     },
     {
       "id": 1028,
       "slug": "mutation_tombstone",
-      "nameEn": "Tombstone"
+      "nameEn": "Tombstone",
+      "nameZh": "墓碑"
     },
     {
       "id": 589,
       "slug": "mysterious_hat",
-      "nameEn": "Fairy's Trinket"
+      "nameEn": "Fairy's Trinket",
+      "nameZh": "仙灵饰品"
     },
     {
       "id": 58,
       "slug": "mystic_staff",
-      "nameEn": "Mystic Staff"
+      "nameEn": "Mystic Staff",
+      "nameZh": "神秘法杖"
     },
     {
       "id": 106,
       "slug": "necronomicon",
-      "nameEn": "Necronomicon"
+      "nameEn": "Necronomicon",
+      "nameZh": "死灵书"
     },
     {
       "id": 193,
       "slug": "necronomicon_2",
-      "nameEn": "Necronomicon"
+      "nameEn": "Necronomicon",
+      "nameZh": "死灵书"
     },
     {
       "id": 194,
       "slug": "necronomicon_3",
-      "nameEn": "Necronomicon"
+      "nameEn": "Necronomicon",
+      "nameZh": "死灵书"
     },
     {
       "id": 1159,
       "slug": "nemesis_curse",
-      "nameEn": "Nemesis Curse"
+      "nameEn": "Nemesis Curse",
+      "nameZh": "天诛之咒"
     },
     {
       "id": 357,
       "slug": "nether_shawl",
-      "nameEn": "Nether Shawl"
+      "nameEn": "Nether Shawl",
+      "nameZh": "幽冥披巾"
     },
     {
       "id": 362,
       "slug": "ninja_gear",
-      "nameEn": "Ninja Gear"
+      "nameEn": "Ninja Gear",
+      "nameZh": "忍者用具"
     },
     {
       "id": 1883,
       "slug": "nothl_sigil",
-      "nameEn": "Nothl Sigil"
+      "nameEn": "Nothl Sigil",
+      "nameZh": "虚无徽记"
     },
     {
       "id": 77,
       "slug": "null_talisman",
-      "nameEn": "Null Talisman"
+      "nameEn": "Null Talisman",
+      "nameZh": "空灵挂件"
     },
     {
       "id": 225,
       "slug": "nullifier",
-      "nameEn": "Nullifier"
+      "nameEn": "Nullifier",
+      "nameZh": "否决坠饰"
     },
     {
       "id": 67,
       "slug": "oblivion_staff",
-      "nameEn": "Oblivion Staff"
+      "nameEn": "Oblivion Staff",
+      "nameZh": "空明杖"
     },
     {
       "id": 947,
       "slug": "occult_bracelet",
-      "nameEn": "Occult Bracelet"
+      "nameEn": "Occult Bracelet",
+      "nameZh": "玄奥手镯"
     },
     {
       "id": 354,
       "slug": "ocean_heart",
-      "nameEn": "Ocean Heart"
+      "nameEn": "Ocean Heart",
+      "nameZh": "海洋之心"
     },
     {
       "id": 235,
       "slug": "octarine_core",
-      "nameEn": "Octarine Core"
+      "nameEn": "Octarine Core",
+      "nameZh": "玲珑心"
     },
     {
       "id": 4300,
       "slug": "ofrenda",
-      "nameEn": "Beloved Memory"
+      "nameEn": "Beloved Memory",
+      "nameZh": "挚爱回忆"
     },
     {
       "id": 4302,
       "slug": "ofrenda_pledge",
-      "nameEn": "Forebearer's Fortune"
+      "nameEn": "Forebearer's Fortune",
+      "nameZh": "先祖的财富"
     },
     {
       "id": 4301,
       "slug": "ofrenda_shovel",
-      "nameEn": "Scrying Shovel"
+      "nameEn": "Scrying Shovel",
+      "nameZh": "占卜之铲"
     },
     {
       "id": 21,
       "slug": "ogre_axe",
-      "nameEn": "Ogre Axe"
+      "nameEn": "Ogre Axe",
+      "nameZh": "食人魔之斧"
     },
     {
       "id": 949,
       "slug": "ogre_seal_totem",
-      "nameEn": "Ogre Seal Totem"
+      "nameEn": "Ogre Seal Totem",
+      "nameZh": "食人魔海豹图腾"
     },
     {
       "id": 569,
       "slug": "orb_of_corrosion",
-      "nameEn": "Orb of Corrosion"
+      "nameEn": "Orb of Corrosion",
+      "nameZh": "腐蚀之珠"
     },
     {
       "id": 378,
       "slug": "orb_of_destruction",
-      "nameEn": "Orb of Destruction"
+      "nameEn": "Orb of Destruction",
+      "nameZh": "毁灭灵球"
     },
     {
       "id": 1575,
       "slug": "orb_of_frost",
-      "nameEn": "Orb of Frost"
+      "nameEn": "Orb of Frost",
+      "nameZh": "冰霜之珠"
     },
     {
       "id": 181,
       "slug": "orb_of_venom",
-      "nameEn": "Orb of Venom"
+      "nameEn": "Orb of Venom",
+      "nameZh": "淬毒之珠"
     },
     {
       "id": 98,
       "slug": "orchid",
-      "nameEn": "Orchid Malevolence"
+      "nameEn": "Orchid Malevolence",
+      "nameZh": "紫怨"
     },
     {
       "id": 1641,
       "slug": "outworld_staff",
-      "nameEn": "Outworld Staff"
+      "nameEn": "Outworld Staff",
+      "nameZh": "殁境法杖"
     },
     {
       "id": 600,
       "slug": "overwhelming_blink",
-      "nameEn": "Overwhelming Blink"
+      "nameEn": "Overwhelming Blink",
+      "nameZh": "盛势闪光"
     },
     {
       "id": 835,
       "slug": "paintball",
-      "nameEn": "Fae Grenade"
+      "nameEn": "Fae Grenade",
+      "nameZh": "仙灵榴弹"
     },
     {
       "id": 376,
       "slug": "paladin_sword",
-      "nameEn": "Paladin Sword"
+      "nameEn": "Paladin Sword",
+      "nameZh": "骑士剑"
     },
     {
       "id": 365,
       "slug": "panic_button",
-      "nameEn": "Magic Lamp"
+      "nameEn": "Magic Lamp",
+      "nameZh": "神妙明灯"
     },
     {
       "id": 1873,
       "slug": "partisans_brand",
-      "nameEn": "Partisan's Brand"
+      "nameEn": "Partisan's Brand",
+      "nameZh": "天游烙印"
     },
     {
       "id": 1128,
       "slug": "pavise",
-      "nameEn": "Pavise"
+      "nameEn": "Pavise",
+      "nameZh": "长盾"
     },
     {
       "id": 638,
       "slug": "penta_edged_sword",
-      "nameEn": "Penta-Edged Sword"
+      "nameEn": "Penta-Edged Sword",
+      "nameZh": "五锋长剑"
     },
     {
       "id": 69,
       "slug": "pers",
-      "nameEn": "Perseverance"
+      "nameEn": "Perseverance",
+      "nameZh": "坚韧球"
     },
     {
       "id": 50,
       "slug": "phase_boots",
-      "nameEn": "Phase Boots"
+      "nameEn": "Phase Boots",
+      "nameZh": "相位鞋"
     },
     {
       "id": 290,
       "slug": "philosophers_stone",
-      "nameEn": "Philosopher's Stone"
+      "nameEn": "Philosopher's Stone",
+      "nameZh": "贤者石"
     },
     {
       "id": 293,
       "slug": "phoenix_ash",
-      "nameEn": "Phoenix Ash"
+      "nameEn": "Phoenix Ash",
+      "nameZh": "凤凰余烬"
     },
     {
       "id": 1107,
       "slug": "phylactery",
-      "nameEn": "Phylactery"
+      "nameEn": "Phylactery",
+      "nameZh": "灵匣"
     },
     {
       "id": 90,
       "slug": "pipe",
-      "nameEn": "Pipe of Insight"
+      "nameEn": "Pipe of Insight",
+      "nameZh": "洞察烟斗"
     },
     {
       "id": 372,
       "slug": "pirate_hat",
-      "nameEn": "Pirate Hat"
+      "nameEn": "Pirate Hat",
+      "nameZh": "海盗帽"
     },
     {
       "id": 9,
       "slug": "platemail",
-      "nameEn": "Platemail"
+      "nameEn": "Platemail",
+      "nameZh": "板甲"
     },
     {
       "id": 1032,
       "slug": "pocket_roshan",
-      "nameEn": "Pocket Roshan"
+      "nameEn": "Pocket Roshan",
+      "nameZh": "袖珍肉山"
     },
     {
       "id": 1030,
       "slug": "pocket_tower",
-      "nameEn": "Pocket Tower"
+      "nameEn": "Pocket Tower",
+      "nameZh": "袖珍高塔"
     },
     {
       "id": 840,
       "slug": "pogo_stick",
-      "nameEn": "Tumbler's Toy"
+      "nameEn": "Tumbler's Toy",
+      "nameZh": "杂技玩具"
     },
     {
       "id": 60,
       "slug": "point_booster",
-      "nameEn": "Point Booster"
+      "nameEn": "Point Booster",
+      "nameZh": "精气之球"
     },
     {
       "id": 1606,
       "slug": "polliwog_charm",
-      "nameEn": "Pollywog Charm"
+      "nameEn": "Pollywog Charm",
+      "nameZh": "蝌蚪护符"
     },
     {
       "id": 71,
       "slug": "poor_mans_shield",
-      "nameEn": "Poor Man's Shield"
+      "nameEn": "Poor Man's Shield",
+      "nameZh": "穷鬼盾"
     },
     {
       "id": 577,
       "slug": "possessed_mask",
-      "nameEn": "Possessed Mask"
+      "nameEn": "Possessed Mask",
+      "nameZh": "附魂面具"
     },
     {
       "id": 63,
       "slug": "power_treads",
-      "nameEn": "Power Treads"
+      "nameEn": "Power Treads",
+      "nameZh": "动力鞋"
     },
     {
       "id": 325,
       "slug": "princes_knife",
-      "nameEn": "Prince's Knife"
+      "nameEn": "Prince's Knife",
+      "nameZh": "亲王短刀"
     },
     {
       "id": 1860,
       "slug": "prophets_pendulum",
-      "nameEn": "Prophet's Pendulum"
+      "nameEn": "Prophet's Pendulum",
+      "nameZh": "先知灵摆"
     },
     {
       "id": 675,
       "slug": "psychic_headband",
-      "nameEn": "Psychic Headband"
+      "nameEn": "Psychic Headband",
+      "nameZh": "通灵头带"
     },
     {
       "id": 306,
       "slug": "pupils_gift",
-      "nameEn": "Pupil's Gift"
+      "nameEn": "Pupil's Gift",
+      "nameZh": "学徒之礼"
     },
     {
       "id": 1608,
       "slug": "pyrrhic_cloak",
-      "nameEn": "Pyrrhic Cloak"
+      "nameEn": "Pyrrhic Cloak",
+      "nameZh": "皮洛士斗篷"
     },
     {
       "id": 10,
       "slug": "quarterstaff",
-      "nameEn": "Quarterstaff"
+      "nameEn": "Quarterstaff",
+      "nameZh": "短棍"
     },
     {
       "id": 11,
       "slug": "quelling_blade",
-      "nameEn": "Quelling Blade"
+      "nameEn": "Quelling Blade",
+      "nameZh": "压制之刃"
     },
     {
       "id": 289,
       "slug": "quickening_charm",
-      "nameEn": "Quickening Charm"
+      "nameEn": "Quickening Charm",
+      "nameZh": "加速护符"
     },
     {
       "id": 686,
       "slug": "quicksilver_amulet",
-      "nameEn": "Quicksilver Amulet"
+      "nameEn": "Quicksilver Amulet",
+      "nameZh": "银闪护符"
     },
     {
       "id": 137,
       "slug": "radiance",
-      "nameEn": "Radiance"
+      "nameEn": "Radiance",
+      "nameZh": "辉耀"
     },
     {
       "id": 133,
       "slug": "rapier",
-      "nameEn": "Divine Rapier"
+      "nameEn": "Divine Rapier",
+      "nameZh": "圣剑"
     },
     {
       "id": 1168,
       "slug": "rattlecage",
-      "nameEn": "Rattlecage"
+      "nameEn": "Rattlecage",
+      "nameZh": "回响之笼"
     },
     {
       "id": 53,
       "slug": "reaver",
-      "nameEn": "Reaver"
+      "nameEn": "Reaver",
+      "nameZh": "掠夺者之斧"
     },
     {
       "id": 207,
       "slug": "recipe_abyssal_blade",
-      "nameEn": "Abyssal Blade Recipe"
+      "nameEn": "Abyssal Blade Recipe",
+      "nameZh": "图纸（深渊之刃）"
     },
     {
       "id": 255,
       "slug": "recipe_aeon_disk",
-      "nameEn": "Aeon Disk Recipe"
+      "nameEn": "Aeon Disk Recipe",
+      "nameZh": "图纸（永恒之盘）"
     },
     {
       "id": 233,
       "slug": "recipe_aether_lens",
-      "nameEn": "Aether Lens Recipe"
+      "nameEn": "Aether Lens Recipe",
+      "nameZh": "图纸（以太透镜）"
     },
     {
       "id": 184,
       "slug": "recipe_ancient_janggo",
-      "nameEn": "Drum of Endurance Recipe"
+      "nameEn": "Drum of Endurance Recipe",
+      "nameZh": "图纸（韧鼓）"
     },
     {
       "id": 606,
       "slug": "recipe_arcane_blink",
-      "nameEn": "Arcane Blink Recipe"
+      "nameEn": "Arcane Blink Recipe",
+      "nameZh": "图纸（秘奥闪光）"
     },
     {
       "id": 179,
       "slug": "recipe_arcane_boots",
-      "nameEn": "Arcane Boots Recipe"
+      "nameEn": "Arcane Boots Recipe",
+      "nameZh": "图纸（奥术鞋）"
     },
     {
       "id": 150,
       "slug": "recipe_armlet",
-      "nameEn": "Armlet of Mordiggian Recipe"
+      "nameEn": "Armlet of Mordiggian Recipe",
+      "nameZh": "图纸（莫尔迪基安的臂章）"
     },
     {
       "id": 111,
       "slug": "recipe_assault",
-      "nameEn": "Assault Cuirass Recipe"
+      "nameEn": "Assault Cuirass Recipe",
+      "nameZh": "图纸（强袭胸甲）"
     },
     {
       "id": 142,
       "slug": "recipe_basher",
-      "nameEn": "Skull Basher Recipe"
+      "nameEn": "Skull Basher Recipe",
+      "nameZh": "图纸（碎颅锤）"
     },
     {
       "id": 1952,
       "slug": "recipe_berserkers_sabatons",
-      "nameEn": "recipe_berserkers_sabatons"
+      "nameEn": "recipe_berserkers_sabatons",
+      "nameZh": "recipe_berserkers_sabatons"
     },
     {
       "id": 144,
       "slug": "recipe_bfury",
-      "nameEn": "Battle Fury Recipe"
+      "nameEn": "Battle Fury Recipe",
+      "nameZh": "图纸（狂战斧）"
     },
     {
       "id": 115,
       "slug": "recipe_black_king_bar",
-      "nameEn": "Black King Bar Recipe"
+      "nameEn": "Black King Bar Recipe",
+      "nameZh": "图纸（黑皇杖）"
     },
     {
       "id": 126,
       "slug": "recipe_blade_mail",
-      "nameEn": "Blade Mail Recipe"
+      "nameEn": "Blade Mail Recipe",
+      "nameZh": "图纸（刃甲）"
     },
     {
       "id": 1941,
       "slug": "recipe_bloodslinger",
-      "nameEn": "recipe_bloodslinger"
+      "nameEn": "recipe_bloodslinger",
+      "nameZh": "recipe_bloodslinger"
     },
     {
       "id": 245,
       "slug": "recipe_bloodthorn",
-      "nameEn": "Bloodthorn Recipe"
+      "nameEn": "Bloodthorn Recipe",
+      "nameZh": "图纸（血棘）"
     },
     {
       "id": 72,
       "slug": "recipe_bracer",
-      "nameEn": "Bracer Recipe"
+      "nameEn": "Bracer Recipe",
+      "nameZh": "图纸（护腕）"
     },
     {
       "id": 85,
       "slug": "recipe_buckler",
-      "nameEn": "Buckler Recipe"
+      "nameEn": "Buckler Recipe",
+      "nameZh": "图纸（玄冥盾牌）"
     },
     {
       "id": 1954,
       "slug": "recipe_caduceus",
-      "nameEn": "Caduceus Recipe"
+      "nameEn": "Caduceus Recipe",
+      "nameZh": "图纸（双蛇杖）"
     },
     {
       "id": 1853,
       "slug": "recipe_consecrated_wraps",
-      "nameEn": "Consecrated Wraps Recipe"
+      "nameEn": "Consecrated Wraps Recipe",
+      "nameZh": "图纸（圣化护服）"
     },
     {
       "id": 1855,
       "slug": "recipe_crellas_crozier",
-      "nameEn": "Crella's Crozier Recipe"
+      "nameEn": "Crella's Crozier Recipe",
+      "nameZh": "图纸（克莱拉牧杖）"
     },
     {
       "id": 243,
       "slug": "recipe_crimson_guard",
-      "nameEn": "Crimson Guard Recipe"
+      "nameEn": "Crimson Guard Recipe",
+      "nameZh": "图纸（赤红甲）"
     },
     {
       "id": 99,
       "slug": "recipe_cyclone",
-      "nameEn": "Eul's Scepter Recipe"
+      "nameEn": "Eul's Scepter Recipe",
+      "nameZh": "图纸（Eul的神圣法杖）"
     },
     {
       "id": 103,
       "slug": "recipe_dagon",
-      "nameEn": "Dagon Recipe"
+      "nameEn": "Dagon Recipe",
+      "nameZh": "图纸（达贡之神力）"
     },
     {
       "id": 1805,
       "slug": "recipe_devastator",
-      "nameEn": "Parasma Recipe"
+      "nameEn": "Parasma Recipe",
+      "nameZh": "图纸（圣斧）"
     },
     {
       "id": 173,
       "slug": "recipe_diffusal_blade",
-      "nameEn": "Diffusal Blade Recipe"
+      "nameEn": "Diffusal Blade Recipe",
+      "nameZh": "图纸（净魂之刃）"
     },
     {
       "id": 1096,
       "slug": "recipe_disperser",
-      "nameEn": "Disperser Recipe"
+      "nameEn": "Disperser Recipe",
+      "nameZh": "图纸（散魂剑）"
     },
     {
       "id": 234,
       "slug": "recipe_dragon_lance",
-      "nameEn": "Dragon Lance Recipe"
+      "nameEn": "Dragon Lance Recipe",
+      "nameZh": "图纸（魔龙枪）"
     },
     {
       "id": 1851,
       "slug": "recipe_essence_distiller",
-      "nameEn": "Essence Distiller Recipe"
+      "nameEn": "Essence Distiller Recipe",
+      "nameZh": "图纸（精之灵器）"
     },
     {
       "id": 691,
       "slug": "recipe_eternal_shroud",
-      "nameEn": "Eternal Shroud Recipe"
+      "nameEn": "Eternal Shroud Recipe",
+      "nameZh": "图纸（永世法衣）"
     },
     {
       "id": 175,
       "slug": "recipe_ethereal_blade",
-      "nameEn": "Ethereal Blade Recipe"
+      "nameEn": "Ethereal Blade Recipe",
+      "nameZh": "图纸（虚灵之刃）"
     },
     {
       "id": 599,
       "slug": "recipe_falcon_blade",
-      "nameEn": "Falcon Blade Recipe"
+      "nameEn": "Falcon Blade Recipe",
+      "nameZh": "图纸（猎鹰战刃）"
     },
     {
       "id": 101,
       "slug": "recipe_force_staff",
-      "nameEn": "Force Staff Recipe"
+      "nameEn": "Force Staff Recipe",
+      "nameZh": "图纸（原力法杖）"
     },
     {
       "id": 253,
       "slug": "recipe_glimmer_cape",
-      "nameEn": "Glimmer Cape Recipe"
+      "nameEn": "Glimmer Cape Recipe",
+      "nameZh": "图纸（微光披风）"
     },
     {
       "id": 140,
       "slug": "recipe_greater_crit",
-      "nameEn": "Daedalus Recipe"
+      "nameEn": "Daedalus Recipe",
+      "nameZh": "图纸（代达罗斯之殇）"
     },
     {
       "id": 230,
       "slug": "recipe_guardian_greaves",
-      "nameEn": "Guardian Greaves Recipe"
+      "nameEn": "Guardian Greaves Recipe",
+      "nameZh": "图纸（卫士胫甲）"
     },
     {
       "id": 1565,
       "slug": "recipe_gungir",
-      "nameEn": "Gleipnir Recipe"
+      "nameEn": "Gleipnir Recipe",
+      "nameZh": "图纸（缚灵索）"
     },
     {
       "id": 64,
       "slug": "recipe_hand_of_midas",
-      "nameEn": "Hand of Midas Recipe"
+      "nameEn": "Hand of Midas Recipe",
+      "nameZh": "图纸（迈达斯之手）"
     },
     {
       "id": 93,
       "slug": "recipe_headdress",
-      "nameEn": "Headdress Recipe"
+      "nameEn": "Headdress Recipe",
+      "nameZh": "图纸（恢复头巾）"
     },
     {
       "id": 113,
       "slug": "recipe_heart",
-      "nameEn": "Heart of Tarrasque Recipe"
+      "nameEn": "Heart of Tarrasque Recipe",
+      "nameZh": "图纸（恐鳌之心）"
     },
     {
       "id": 209,
       "slug": "recipe_heavens_halberd",
-      "nameEn": "Heaven's Halberd Recipe"
+      "nameEn": "Heaven's Halberd Recipe",
+      "nameZh": "图纸（天堂之戟）"
     },
     {
       "id": 163,
       "slug": "recipe_helm_of_the_dominator",
-      "nameEn": "Helm of the Dominator Recipe"
+      "nameEn": "Helm of the Dominator Recipe",
+      "nameZh": "图纸（支配头盔）"
     },
     {
       "id": 633,
       "slug": "recipe_helm_of_the_overlord",
-      "nameEn": "Helm of the Overlord Recipe"
+      "nameEn": "Helm of the Overlord Recipe",
+      "nameZh": "图纸（统御头盔）"
     },
     {
       "id": 268,
       "slug": "recipe_holy_locket",
-      "nameEn": "Holy Locket Recipe"
+      "nameEn": "Holy Locket Recipe",
+      "nameZh": "图纸（圣洁吊坠）"
     },
     {
       "id": 262,
       "slug": "recipe_hurricane_pike",
-      "nameEn": "Hurricane Pike Recipe"
+      "nameEn": "Hurricane Pike Recipe",
+      "nameZh": "图纸（飓风长戟）"
     },
     {
       "id": 1857,
       "slug": "recipe_hydras_breath",
-      "nameEn": "Hydra's Breath Recipe"
+      "nameEn": "Hydra's Breath Recipe",
+      "nameZh": "图纸（怪蛇之息）"
     },
     {
       "id": 238,
       "slug": "recipe_iron_talon",
-      "nameEn": "Iron Talon Recipe"
+      "nameEn": "Iron Talon Recipe",
+      "nameZh": "图纸（寒铁钢爪）"
     },
     {
       "id": 258,
       "slug": "recipe_kaya",
-      "nameEn": "Kaya Recipe"
+      "nameEn": "Kaya Recipe",
+      "nameZh": "图纸（慧光）"
     },
     {
       "id": 148,
       "slug": "recipe_lesser_crit",
-      "nameEn": "Crystalys Recipe"
+      "nameEn": "Crystalys Recipe",
+      "nameZh": "图纸（水晶剑）"
     },
     {
       "id": 221,
       "slug": "recipe_lotus_orb",
-      "nameEn": "Lotus Orb Recipe"
+      "nameEn": "Lotus Orb Recipe",
+      "nameZh": "图纸（清莲宝珠）"
     },
     {
       "id": 165,
       "slug": "recipe_maelstrom",
-      "nameEn": "Maelstrom Recipe"
+      "nameEn": "Maelstrom Recipe",
+      "nameZh": "图纸（漩涡）"
     },
     {
       "id": 35,
       "slug": "recipe_magic_wand",
-      "nameEn": "Magic Wand Recipe"
+      "nameEn": "Magic Wand Recipe",
+      "nameZh": "图纸（魔杖）"
     },
     {
       "id": 146,
       "slug": "recipe_manta",
-      "nameEn": "Manta Style Recipe"
+      "nameEn": "Manta Style Recipe",
+      "nameZh": "图纸（幻影斧）"
     },
     {
       "id": 78,
       "slug": "recipe_mekansm",
-      "nameEn": "Mekansm Recipe"
+      "nameEn": "Mekansm Recipe",
+      "nameZh": "图纸（梅肯斯姆）"
     },
     {
       "id": 222,
       "slug": "recipe_meteor_hammer",
-      "nameEn": "Meteor Hammer Recipe"
+      "nameEn": "Meteor Hammer Recipe",
+      "nameZh": "图纸（陨星锤）"
     },
     {
       "id": 157,
       "slug": "recipe_mjollnir",
-      "nameEn": "Mjollnir Recipe"
+      "nameEn": "Mjollnir Recipe",
+      "nameZh": "图纸（雷神之锤）"
     },
     {
       "id": 134,
       "slug": "recipe_monkey_king_bar",
-      "nameEn": "Monkey King Bar Recipe"
+      "nameEn": "Monkey King Bar Recipe",
+      "nameZh": "图纸（金箍棒）"
     },
     {
       "id": 105,
       "slug": "recipe_necronomicon",
-      "nameEn": "Necronomicon Recipe"
+      "nameEn": "Necronomicon Recipe",
+      "nameZh": "图纸（死灵书）"
     },
     {
       "id": 76,
       "slug": "recipe_null_talisman",
-      "nameEn": "Null Talisman Recipe"
+      "nameEn": "Null Talisman Recipe",
+      "nameZh": "图纸（空灵挂件）"
     },
     {
       "id": 228,
       "slug": "recipe_octarine_core",
-      "nameEn": "Octarine Core Recipe"
+      "nameEn": "Octarine Core Recipe",
+      "nameZh": "图纸（玲珑心）"
     },
     {
       "id": 97,
       "slug": "recipe_orchid",
-      "nameEn": "Orchid Malevolence Recipe"
+      "nameEn": "Orchid Malevolence Recipe",
+      "nameZh": "图纸（紫怨）"
     },
     {
       "id": 608,
       "slug": "recipe_overwhelming_blink",
-      "nameEn": "Overwhelming Blink Recipe"
+      "nameEn": "Overwhelming Blink Recipe",
+      "nameZh": "图纸（盛势闪光）"
     },
     {
       "id": 1127,
       "slug": "recipe_pavise",
-      "nameEn": "Pavise Recipe"
+      "nameEn": "Pavise Recipe",
+      "nameZh": "图纸（长盾）"
     },
     {
       "id": 1106,
       "slug": "recipe_phylactery",
-      "nameEn": "Phylactery Recipe"
+      "nameEn": "Phylactery Recipe",
+      "nameZh": "图纸（灵匣）"
     },
     {
       "id": 89,
       "slug": "recipe_pipe",
-      "nameEn": "Pipe of Insight Recipe"
+      "nameEn": "Pipe of Insight Recipe",
+      "nameZh": "图纸（洞察烟斗）"
     },
     {
       "id": 109,
       "slug": "recipe_refresher",
-      "nameEn": "Refresher Orb Recipe"
+      "nameEn": "Refresher Orb Recipe",
+      "nameZh": "图纸（刷新球）"
     },
     {
       "id": 87,
       "slug": "recipe_ring_of_basilius",
-      "nameEn": "Ring of Basilius Recipe"
+      "nameEn": "Ring of Basilius Recipe",
+      "nameZh": "图纸（王者之戒）"
     },
     {
       "id": 205,
       "slug": "recipe_rod_of_atos",
-      "nameEn": "Rod of Atos Recipe"
+      "nameEn": "Rod of Atos Recipe",
+      "nameZh": "图纸（阿托斯之棍）"
     },
     {
       "id": 161,
       "slug": "recipe_sange",
-      "nameEn": "Sange Recipe"
+      "nameEn": "Sange Recipe",
+      "nameZh": "图纸（散华）"
     },
     {
       "id": 95,
       "slug": "recipe_sheepstick",
-      "nameEn": "Scythe of Vyse Recipe"
+      "nameEn": "Scythe of Vyse Recipe",
+      "nameZh": "图纸（邪恶镰刀）"
     },
     {
       "id": 118,
       "slug": "recipe_shivas_guard",
-      "nameEn": "Shiva's Guard Recipe"
+      "nameEn": "Shiva's Guard Recipe",
+      "nameZh": "图纸（希瓦的守护）"
     },
     {
       "id": 248,
       "slug": "recipe_silver_edge",
-      "nameEn": "Silver Edge Recipe"
+      "nameEn": "Silver Edge Recipe",
+      "nameZh": "图纸（白银之锋）"
     },
     {
       "id": 1947,
       "slug": "recipe_skypiercer",
-      "nameEn": "Skypiercer Recipe"
+      "nameEn": "Skypiercer Recipe",
+      "nameZh": "图纸（破天之矛）"
     },
     {
       "id": 227,
       "slug": "recipe_solar_crest",
-      "nameEn": "Solar Crest Recipe"
+      "nameEn": "Solar Crest Recipe",
+      "nameZh": "图纸（炎阳纹章）"
     },
     {
       "id": 177,
       "slug": "recipe_soul_ring",
-      "nameEn": "Soul Ring Recipe"
+      "nameEn": "Soul Ring Recipe",
+      "nameZh": "图纸（灵魂之戒）"
     },
     {
       "id": 1715,
       "slug": "recipe_specialists_array",
-      "nameEn": "Specialist's Array Recipe"
+      "nameEn": "Specialist's Array Recipe",
+      "nameZh": "图纸（行家阵列）"
     },
     {
       "id": 122,
       "slug": "recipe_sphere",
-      "nameEn": "Linken's Sphere Recipe"
+      "nameEn": "Linken's Sphere Recipe",
+      "nameZh": "图纸（林肯法球）"
     },
     {
       "id": 266,
       "slug": "recipe_spirit_vessel",
-      "nameEn": "Spirit Vessel Recipe"
+      "nameEn": "Spirit Vessel Recipe",
+      "nameZh": "图纸（魂之灵瓮）"
     },
     {
       "id": 1945,
       "slug": "recipe_starforge",
-      "nameEn": "Starforge Recipe"
+      "nameEn": "Starforge Recipe",
+      "nameZh": "图纸（锻星炉）"
     },
     {
       "id": 607,
       "slug": "recipe_swift_blink",
-      "nameEn": "Swift Blink Recipe"
+      "nameEn": "Swift Blink Recipe",
+      "nameZh": "图纸（迅疾闪光）"
     },
     {
       "id": 47,
       "slug": "recipe_travel_boots",
-      "nameEn": "Boots of Travel Recipe"
+      "nameEn": "Boots of Travel Recipe",
+      "nameZh": "图纸（远行鞋）"
     },
     {
       "id": 275,
       "slug": "recipe_trident",
-      "nameEn": "Trident Recipe"
+      "nameEn": "Trident Recipe",
+      "nameZh": "图纸（三元重戟）"
     },
     {
       "id": 270,
       "slug": "recipe_ultimate_scepter_2",
-      "nameEn": "Aghanim's Blessing Recipe"
+      "nameEn": "Aghanim's Blessing Recipe",
+      "nameZh": "阿哈利姆福佑"
     },
     {
       "id": 91,
       "slug": "recipe_urn_of_shadows",
-      "nameEn": "Urn of Shadows Recipe"
+      "nameEn": "Urn of Shadows Recipe",
+      "nameZh": "图纸（影之灵龛）"
     },
     {
       "id": 189,
       "slug": "recipe_veil_of_discord",
-      "nameEn": "Veil of Discord Recipe"
+      "nameEn": "Veil of Discord Recipe",
+      "nameZh": "图纸（纷争面纱）"
     },
     {
       "id": 612,
       "slug": "recipe_wind_waker",
-      "nameEn": "Wind Waker Recipe"
+      "nameEn": "Wind Waker Recipe",
+      "nameZh": "图纸（风之杖）"
     },
     {
       "id": 533,
       "slug": "recipe_witch_blade",
-      "nameEn": "Witch Blade Recipe"
+      "nameEn": "Witch Blade Recipe",
+      "nameZh": "图纸（巫师之刃）"
     },
     {
       "id": 74,
       "slug": "recipe_wraith_band",
-      "nameEn": "Wraith Band Recipe"
+      "nameEn": "Wraith Band Recipe",
+      "nameZh": "图纸（怨灵系带）"
     },
     {
       "id": 907,
       "slug": "recipe_wraith_pact",
-      "nameEn": "recipe_wraith_pact"
+      "nameEn": "recipe_wraith_pact",
+      "nameZh": "recipe_wraith_pact"
     },
     {
       "id": 169,
       "slug": "recipe_yasha",
-      "nameEn": "Yasha Recipe"
+      "nameEn": "Yasha Recipe",
+      "nameZh": "图纸（夜叉）"
     },
     {
       "id": 1880,
       "slug": "red_ledger",
-      "nameEn": "Red Ledger"
+      "nameEn": "Red Ledger",
+      "nameZh": "悬红"
     },
     {
       "id": 110,
       "slug": "refresher",
-      "nameEn": "Refresher Orb"
+      "nameEn": "Refresher Orb",
+      "nameZh": "刷新球"
     },
     {
       "id": 260,
       "slug": "refresher_shard",
-      "nameEn": "Refresher Shard"
+      "nameEn": "Refresher Shard",
+      "nameZh": "刷新球碎片"
     },
     {
       "id": 54,
       "slug": "relic",
-      "nameEn": "Sacred Relic"
+      "nameEn": "Sacred Relic",
+      "nameZh": "圣者遗物"
     },
     {
       "id": 308,
       "slug": "repair_kit",
-      "nameEn": "Repair Kit"
+      "nameEn": "Repair Kit",
+      "nameZh": "维修器具"
     },
     {
       "id": 911,
       "slug": "revenants_brooch",
-      "nameEn": "Revenant's Brooch"
+      "nameEn": "Revenant's Brooch",
+      "nameZh": "英灵胸针"
     },
     {
       "id": 1718,
       "slug": "riftshadow_prism",
-      "nameEn": "Riftshadow Prism"
+      "nameEn": "Riftshadow Prism",
+      "nameZh": "影墟棱晶"
     },
     {
       "id": 212,
       "slug": "ring_of_aquila",
-      "nameEn": "Ring of Aquila"
+      "nameEn": "Ring of Aquila",
+      "nameZh": "天鹰之戒"
     },
     {
       "id": 88,
       "slug": "ring_of_basilius",
-      "nameEn": "Ring of Basilius"
+      "nameEn": "Ring of Basilius",
+      "nameZh": "王者之戒"
     },
     {
       "id": 56,
       "slug": "ring_of_health",
-      "nameEn": "Ring of Health"
+      "nameEn": "Ring of Health",
+      "nameZh": "治疗指环"
     },
     {
       "id": 12,
       "slug": "ring_of_protection",
-      "nameEn": "Ring of Protection"
+      "nameEn": "Ring of Protection",
+      "nameZh": "守护指环"
     },
     {
       "id": 27,
       "slug": "ring_of_regen",
-      "nameEn": "Ring of Regen"
+      "nameEn": "Ring of Regen",
+      "nameZh": "回复戒指"
     },
     {
       "id": 279,
       "slug": "ring_of_tarrasque",
-      "nameEn": "Ring of Tarrasque"
+      "nameEn": "Ring of Tarrasque",
+      "nameZh": "恐鳌之戒"
     },
     {
       "id": 1600,
       "slug": "rippers_lash",
-      "nameEn": "Ripper's Lash"
+      "nameEn": "Ripper's Lash",
+      "nameZh": "撕裂之鞭"
     },
     {
       "id": 1944,
       "slug": "ristuls_devotion",
-      "nameEn": "Ristul's Devotion"
+      "nameEn": "Ristul's Devotion",
+      "nameZh": "瑞斯图尔的奉献"
     },
     {
       "id": 1021,
       "slug": "river_painter",
-      "nameEn": "River Vial: Chrome"
+      "nameEn": "River Vial: Chrome",
+      "nameZh": "河水药瓶：液铬"
     },
     {
       "id": 1022,
       "slug": "river_painter2",
-      "nameEn": "River Vial: Dry"
+      "nameEn": "River Vial: Dry",
+      "nameZh": "河水药瓶：干涸"
     },
     {
       "id": 1023,
       "slug": "river_painter3",
-      "nameEn": "River Vial: Slime"
+      "nameEn": "River Vial: Slime",
+      "nameZh": "河水药瓶：烂泥"
     },
     {
       "id": 1024,
       "slug": "river_painter4",
-      "nameEn": "River Vial: Oil"
+      "nameEn": "River Vial: Oil",
+      "nameZh": "河水药瓶：油污"
     },
     {
       "id": 1025,
       "slug": "river_painter5",
-      "nameEn": "River Vial: Electrified"
+      "nameEn": "River Vial: Electrified",
+      "nameZh": "河水药瓶：导电"
     },
     {
       "id": 1026,
       "slug": "river_painter6",
-      "nameEn": "River Vial: Potion"
+      "nameEn": "River Vial: Potion",
+      "nameZh": "河水药瓶：魔水"
     },
     {
       "id": 1027,
       "slug": "river_painter7",
-      "nameEn": "River Vial: Blood"
+      "nameEn": "River Vial: Blood",
+      "nameZh": "河水药瓶：血红"
     },
     {
       "id": 19,
       "slug": "robe",
-      "nameEn": "Robe of the Magi"
+      "nameEn": "Robe of the Magi",
+      "nameZh": "法师长袍"
     },
     {
       "id": 206,
       "slug": "rod_of_atos",
-      "nameEn": "Rod of Atos"
+      "nameEn": "Rod of Atos",
+      "nameZh": "阿托斯之棍"
     },
     {
       "id": 1804,
       "slug": "roshans_banner",
-      "nameEn": "Roshan's Banner"
+      "nameEn": "Roshan's Banner",
+      "nameZh": "肉山的战旗"
     },
     {
       "id": 305,
       "slug": "royal_jelly",
-      "nameEn": "Royal Jelly"
+      "nameEn": "Royal Jelly",
+      "nameZh": "蜂王浆"
     },
     {
       "id": 1154,
       "slug": "royale_with_cheese",
-      "nameEn": "Block of Cheese"
+      "nameEn": "Block of Cheese",
+      "nameZh": "奶酪块"
     },
     {
       "id": 1157,
       "slug": "safety_bubble",
-      "nameEn": "Safety Bubble"
+      "nameEn": "Safety Bubble",
+      "nameZh": "安全泡泡"
     },
     {
       "id": 162,
       "slug": "sange",
-      "nameEn": "Sange"
+      "nameEn": "Sange",
+      "nameZh": "散华"
     },
     {
       "id": 154,
       "slug": "sange_and_yasha",
-      "nameEn": "Sange and Yasha"
+      "nameEn": "Sange and Yasha",
+      "nameZh": "散夜对剑"
     },
     {
       "id": 156,
       "slug": "satanic",
-      "nameEn": "Satanic"
+      "nameEn": "Satanic",
+      "nameZh": "撒旦之邪力"
     },
     {
       "id": 1604,
       "slug": "searing_signet",
-      "nameEn": "Searing Signet"
+      "nameEn": "Searing Signet",
+      "nameZh": "炽热纹章"
     },
     {
       "id": 945,
       "slug": "seeds_of_serenity",
-      "nameEn": "Seeds of Serenity"
+      "nameEn": "Seeds of Serenity",
+      "nameZh": "宁静种籽"
     },
     {
       "id": 294,
       "slug": "seer_stone",
-      "nameEn": "Seer Stone"
+      "nameEn": "Seer Stone",
+      "nameZh": "先哲之石"
     },
     {
       "id": 1605,
       "slug": "serrated_shiv",
-      "nameEn": "Serrated Shiv"
+      "nameEn": "Serrated Shiv",
+      "nameZh": "锯齿短刀"
     },
     {
       "id": 215,
       "slug": "shadow_amulet",
-      "nameEn": "Shadow Amulet"
+      "nameEn": "Shadow Amulet",
+      "nameZh": "暗影护符"
     },
     {
       "id": 1848,
       "slug": "shawl",
-      "nameEn": "Shawl"
+      "nameEn": "Shawl",
+      "nameZh": "披巾"
     },
     {
       "id": 96,
       "slug": "sheepstick",
-      "nameEn": "Scythe of Vyse"
+      "nameEn": "Scythe of Vyse",
+      "nameZh": "邪恶镰刀"
     },
     {
       "id": 119,
       "slug": "shivas_guard",
-      "nameEn": "Shiva's Guard"
+      "nameEn": "Shiva's Guard",
+      "nameZh": "希瓦的守护"
     },
     {
       "id": 249,
       "slug": "silver_edge",
-      "nameEn": "Silver Edge"
+      "nameEn": "Silver Edge",
+      "nameZh": "白银之锋"
     },
     {
       "id": 1639,
       "slug": "sisters_shroud",
-      "nameEn": "Sister's Shroud"
+      "nameEn": "Sister's Shroud",
+      "nameZh": "魅影之衣"
     },
     {
       "id": 160,
       "slug": "skadi",
-      "nameEn": "Eye of Skadi"
+      "nameEn": "Eye of Skadi",
+      "nameZh": "斯嘉蒂之眼"
     },
     {
       "id": 1948,
       "slug": "skypiercer",
-      "nameEn": "Skypiercer"
+      "nameEn": "Skypiercer",
+      "nameZh": "破天之矛"
     },
     {
       "id": 14,
       "slug": "slippers",
-      "nameEn": "Slippers of Agility"
+      "nameEn": "Slippers of Agility",
+      "nameZh": "敏捷便鞋"
     },
     {
       "id": 188,
       "slug": "smoke_of_deceit",
-      "nameEn": "Smoke of Deceit"
+      "nameEn": "Smoke of Deceit",
+      "nameZh": "诡计之雾"
     },
     {
       "id": 28,
       "slug": "sobi_mask",
-      "nameEn": "Sage's Mask"
+      "nameEn": "Sage's Mask",
+      "nameZh": "贤者面罩"
     },
     {
       "id": 229,
       "slug": "solar_crest",
-      "nameEn": "Solar Crest"
+      "nameEn": "Solar Crest",
+      "nameZh": "炎阳纹章"
     },
     {
       "id": 129,
       "slug": "soul_booster",
-      "nameEn": "Soul Booster"
+      "nameEn": "Soul Booster",
+      "nameZh": "振魂石"
     },
     {
       "id": 178,
       "slug": "soul_ring",
-      "nameEn": "Soul Ring"
+      "nameEn": "Soul Ring",
+      "nameZh": "灵魂之戒"
     },
     {
       "id": 1124,
       "slug": "spark_of_courage",
-      "nameEn": "Spark of Courage"
+      "nameEn": "Spark of Courage",
+      "nameZh": "勇气之光"
     },
     {
       "id": 1076,
       "slug": "specialists_array",
-      "nameEn": "Specialist's Array"
+      "nameEn": "Specialist's Array",
+      "nameZh": "行家阵列"
     },
     {
       "id": 311,
       "slug": "spell_prism",
-      "nameEn": "Spell Prism"
+      "nameEn": "Spell Prism",
+      "nameZh": "法术棱镜"
     },
     {
       "id": 1859,
       "slug": "spellslinger",
-      "nameEn": "Spellslinger"
+      "nameEn": "Spellslinger",
+      "nameZh": "咏咒之坠"
     },
     {
       "id": 123,
       "slug": "sphere",
-      "nameEn": "Linken's Sphere"
+      "nameEn": "Linken's Sphere",
+      "nameZh": "林肯法球"
     },
     {
       "id": 326,
       "slug": "spider_legs",
-      "nameEn": "Spider Legs"
+      "nameEn": "Spider Legs",
+      "nameZh": "网虫腿"
     },
     {
       "id": 267,
       "slug": "spirit_vessel",
-      "nameEn": "Spirit Vessel"
+      "nameEn": "Spirit Vessel",
+      "nameZh": "魂之灵瓮"
     },
     {
       "id": 1847,
       "slug": "splintmail",
-      "nameEn": "Splintmail"
+      "nameEn": "Splintmail",
+      "nameZh": "片甲"
     },
     {
       "id": 336,
       "slug": "spy_gadget",
-      "nameEn": "Telescope"
+      "nameEn": "Telescope",
+      "nameZh": "望远镜"
     },
     {
       "id": 23,
       "slug": "staff_of_wizardry",
-      "nameEn": "Staff of Wizardry"
+      "nameEn": "Staff of Wizardry",
+      "nameZh": "魔力法杖"
     },
     {
       "id": 1946,
       "slug": "starforge",
-      "nameEn": "Starforge"
+      "nameEn": "Starforge",
+      "nameZh": "锻星炉"
     },
     {
       "id": 1949,
       "slug": "stone_of_recall",
-      "nameEn": "Stone of Recall"
+      "nameEn": "Stone of Recall",
+      "nameZh": "召回之石"
     },
     {
       "id": 1861,
       "slug": "stonefeather_satchel",
-      "nameEn": "Stonefeather Satchel"
+      "nameEn": "Stonefeather Satchel",
+      "nameZh": "石羽小包"
     },
     {
       "id": 585,
       "slug": "stormcrafter",
-      "nameEn": "Stormcrafter"
+      "nameEn": "Stormcrafter",
+      "nameZh": "风暴宝器"
     },
     {
       "id": 182,
       "slug": "stout_shield",
-      "nameEn": "Stout Shield"
+      "nameEn": "Stout Shield",
+      "nameZh": "圆盾"
     },
     {
       "id": 292,
       "slug": "stygian_desolator",
-      "nameEn": "Stygian Desolator"
+      "nameEn": "Stygian Desolator",
+      "nameZh": "寂灭"
     },
     {
       "id": 1029,
       "slug": "super_blink",
-      "nameEn": "super_blink"
+      "nameEn": "super_blink",
+      "nameZh": "super_blink"
     },
     {
       "id": 603,
       "slug": "swift_blink",
-      "nameEn": "Swift Blink"
+      "nameEn": "Swift Blink",
+      "nameZh": "迅疾闪光"
     },
     {
       "id": 32,
       "slug": "talisman_of_evasion",
-      "nameEn": "Talisman of Evasion"
+      "nameEn": "Talisman of Evasion",
+      "nameZh": "闪避护符"
     },
     {
       "id": 44,
       "slug": "tango",
-      "nameEn": "Tango"
+      "nameEn": "Tango",
+      "nameZh": "树之祭祀"
     },
     {
       "id": 241,
       "slug": "tango_single",
-      "nameEn": "Tango (Shared)"
+      "nameEn": "Tango (Shared)",
+      "nameZh": "树之祭祀（共享）"
     },
     {
       "id": 379,
       "slug": "the_leveller",
-      "nameEn": "The Leveller"
+      "nameEn": "The Leveller",
+      "nameZh": "平世剑"
     },
     {
       "id": 310,
       "slug": "third_eye",
-      "nameEn": "Third Eye"
+      "nameEn": "Third Eye",
+      "nameZh": "第三只眼"
     },
     {
       "id": 1802,
       "slug": "tiara_of_selemene",
-      "nameEn": "Tiara of Selemene"
+      "nameEn": "Tiara of Selemene",
+      "nameZh": "赛莉蒙妮之冠"
     },
     {
       "id": 1875,
       "slug": "tidehunter_fish",
-      "nameEn": "Leviathan's Fish"
+      "nameEn": "Leviathan's Fish",
+      "nameZh": "利维坦的鱼"
     },
     {
       "id": 2091,
       "slug": "tier1_token",
-      "nameEn": "Tier 1 Token"
+      "nameEn": "Tier 1 Token",
+      "nameZh": "第1级代币"
     },
     {
       "id": 2092,
       "slug": "tier2_token",
-      "nameEn": "Tier 2 Token"
+      "nameEn": "Tier 2 Token",
+      "nameZh": "第2级代币"
     },
     {
       "id": 2093,
       "slug": "tier3_token",
-      "nameEn": "Tier 3 Token"
+      "nameEn": "Tier 3 Token",
+      "nameZh": "第3级代币"
     },
     {
       "id": 2094,
       "slug": "tier4_token",
-      "nameEn": "Tier 4 Token"
+      "nameEn": "Tier 4 Token",
+      "nameZh": "第4级代币"
     },
     {
       "id": 2095,
       "slug": "tier5_token",
-      "nameEn": "Tier 5 Token"
+      "nameEn": "Tier 5 Token",
+      "nameZh": "第5级代币"
     },
     {
       "id": 300,
       "slug": "timeless_relic",
-      "nameEn": "Timeless Relic"
+      "nameEn": "Timeless Relic",
+      "nameZh": "永恒遗物"
     },
     {
       "id": 381,
       "slug": "titan_sliver",
-      "nameEn": "Titan Sliver"
+      "nameEn": "Titan Sliver",
+      "nameZh": "巨神残铁"
     },
     {
       "id": 307,
       "slug": "tome_of_aghanim",
-      "nameEn": "Tome of Aghanim"
+      "nameEn": "Tome of Aghanim",
+      "nameZh": "阿哈利姆之书"
     },
     {
       "id": 257,
       "slug": "tome_of_knowledge",
-      "nameEn": "Tome of Knowledge"
+      "nameEn": "Tome of Knowledge",
+      "nameZh": "知识之书"
     },
     {
       "id": 46,
       "slug": "tpscroll",
-      "nameEn": "Town Portal Scroll"
+      "nameEn": "Town Portal Scroll",
+      "nameZh": "回城卷轴"
     },
     {
       "id": 214,
       "slug": "tranquil_boots",
-      "nameEn": "Tranquil Boots"
+      "nameEn": "Tranquil Boots",
+      "nameZh": "静谧之鞋"
     },
     {
       "id": 48,
       "slug": "travel_boots",
-      "nameEn": "Boots of Travel"
+      "nameEn": "Boots of Travel",
+      "nameZh": "远行鞋"
     },
     {
       "id": 220,
       "slug": "travel_boots_2",
-      "nameEn": "Boots of Travel 2"
+      "nameEn": "Boots of Travel 2",
+      "nameZh": "远行鞋"
     },
     {
       "id": 571,
       "slug": "trickster_cloak",
-      "nameEn": "Trickster Cloak"
+      "nameEn": "Trickster Cloak",
+      "nameZh": "欺诈师斗篷"
     },
     {
       "id": 369,
       "slug": "trident",
-      "nameEn": "Trident"
+      "nameEn": "Trident",
+      "nameZh": "三元重戟"
     },
     {
       "id": 356,
       "slug": "trusty_shovel",
-      "nameEn": "Trusty Shovel"
+      "nameEn": "Trusty Shovel",
+      "nameZh": "可靠铁铲"
     },
     {
       "id": 24,
       "slug": "ultimate_orb",
-      "nameEn": "Ultimate Orb"
+      "nameEn": "Ultimate Orb",
+      "nameZh": "极限法球"
     },
     {
       "id": 108,
       "slug": "ultimate_scepter",
-      "nameEn": "Aghanim's Scepter"
+      "nameEn": "Aghanim's Scepter",
+      "nameZh": "阿哈利姆神杖"
     },
     {
       "id": 271,
       "slug": "ultimate_scepter_2",
-      "nameEn": "Aghanim's Blessing"
+      "nameEn": "Aghanim's Blessing",
+      "nameZh": "阿哈利姆福佑"
     },
     {
       "id": 727,
       "slug": "ultimate_scepter_roshan",
-      "nameEn": "Aghanim's Blessing - Roshan"
+      "nameEn": "Aghanim's Blessing - Roshan",
+      "nameZh": "阿哈利姆福佑 - 肉山"
     },
     {
       "id": 1598,
       "slug": "unrelenting_eye",
-      "nameEn": "Unrelenting Eye"
+      "nameEn": "Unrelenting Eye",
+      "nameZh": "不屈之眼"
     },
     {
       "id": 838,
       "slug": "unstable_wand",
-      "nameEn": "Pig Pole"
+      "nameEn": "Pig Pole",
+      "nameZh": "豚杆"
     },
     {
       "id": 1161,
       "slug": "unwavering_condition",
-      "nameEn": "Unwavering Condition"
+      "nameEn": "Unwavering Condition",
+      "nameZh": "坚毅之件"
     },
     {
       "id": 92,
       "slug": "urn_of_shadows",
-      "nameEn": "Urn of Shadows"
+      "nameEn": "Urn of Shadows",
+      "nameZh": "影之灵龛"
     },
     {
       "id": 331,
       "slug": "vambrace",
-      "nameEn": "Vambrace"
+      "nameEn": "Vambrace",
+      "nameZh": "臂甲"
     },
     {
       "id": 297,
       "slug": "vampire_fangs",
-      "nameEn": "Vampire Fangs"
+      "nameEn": "Vampire Fangs",
+      "nameZh": "吸血鬼獠牙"
     },
     {
       "id": 125,
       "slug": "vanguard",
-      "nameEn": "Vanguard"
+      "nameEn": "Vanguard",
+      "nameZh": "先锋盾"
     },
     {
       "id": 190,
       "slug": "veil_of_discord",
-      "nameEn": "Veil of Discord"
+      "nameEn": "Veil of Discord",
+      "nameZh": "纷争面纱"
     },
     {
       "id": 1882,
       "slug": "vile_phial",
-      "nameEn": "Vile Phial"
+      "nameEn": "Vile Phial",
+      "nameZh": "邪恶药瓶"
     },
     {
       "id": 2096,
       "slug": "vindicators_axe",
-      "nameEn": "Vindicator's Axe"
+      "nameEn": "Vindicator's Axe",
+      "nameZh": "正义之斧"
     },
     {
       "id": 61,
       "slug": "vitality_booster",
-      "nameEn": "Vitality Booster"
+      "nameEn": "Vitality Booster",
+      "nameZh": "活力之球"
     },
     {
       "id": 81,
       "slug": "vladmir",
-      "nameEn": "Vladmir's Offering"
+      "nameEn": "Vladmir's Offering",
+      "nameZh": "弗拉迪米尔的祭品"
     },
     {
       "id": 57,
       "slug": "void_stone",
-      "nameEn": "Void Stone"
+      "nameEn": "Void Stone",
+      "nameZh": "虚无宝石"
     },
     {
       "id": 473,
       "slug": "voodoo_mask",
-      "nameEn": "Voodoo Mask"
+      "nameEn": "Voodoo Mask",
+      "nameZh": "巫毒面具"
     },
     {
       "id": 218,
       "slug": "ward_dispenser",
-      "nameEn": "Observer and Sentry Wards"
+      "nameEn": "Observer and Sentry Wards",
+      "nameZh": "侦察·岗哨守卫"
     },
     {
       "id": 42,
       "slug": "ward_observer",
-      "nameEn": "Observer Ward"
+      "nameEn": "Observer Ward",
+      "nameZh": "侦察守卫"
     },
     {
       "id": 43,
       "slug": "ward_sentry",
-      "nameEn": "Sentry Ward"
+      "nameEn": "Sentry Ward",
+      "nameZh": "岗哨守卫"
     },
     {
       "id": 1716,
       "slug": "weighted_dice",
-      "nameEn": "Weighted Dice"
+      "nameEn": "Weighted Dice",
+      "nameZh": "加重骰子"
     },
     {
       "id": 1158,
       "slug": "whisper_of_the_dread",
-      "nameEn": "Whisper of the Dread"
+      "nameEn": "Whisper of the Dread",
+      "nameZh": "邪道私语"
     },
     {
       "id": 244,
       "slug": "wind_lace",
-      "nameEn": "Wind Lace"
+      "nameEn": "Wind Lace",
+      "nameZh": "风灵之纹"
     },
     {
       "id": 610,
       "slug": "wind_waker",
-      "nameEn": "Wind Waker"
+      "nameEn": "Wind Waker",
+      "nameZh": "风之杖"
     },
     {
       "id": 534,
       "slug": "witch_blade",
-      "nameEn": "Witch Blade"
+      "nameEn": "Witch Blade",
+      "nameZh": "巫师之刃"
     },
     {
       "id": 330,
       "slug": "witless_shako",
-      "nameEn": "Witless Shako"
+      "nameEn": "Witless Shako",
+      "nameZh": "无知小帽"
     },
     {
       "id": 1849,
       "slug": "wizard_hat",
-      "nameEn": "Wizard Hat"
+      "nameEn": "Wizard Hat",
+      "nameZh": "巫师帽"
     },
     {
       "id": 368,
       "slug": "woodland_striders",
-      "nameEn": "Woodland Striders"
+      "nameEn": "Woodland Striders",
+      "nameZh": "林地神行靴"
     },
     {
       "id": 75,
       "slug": "wraith_band",
-      "nameEn": "Wraith Band"
+      "nameEn": "Wraith Band",
+      "nameZh": "怨灵系带"
     },
     {
       "id": 908,
       "slug": "wraith_pact",
-      "nameEn": "Wraith Pact"
+      "nameEn": "Wraith Pact",
+      "nameZh": "怨灵之契"
     },
     {
       "id": 170,
       "slug": "yasha",
-      "nameEn": "Yasha"
+      "nameEn": "Yasha",
+      "nameZh": "夜叉"
     },
     {
       "id": 277,
       "slug": "yasha_and_kaya",
-      "nameEn": "Yasha and Kaya"
+      "nameEn": "Yasha and Kaya",
+      "nameZh": "慧夜对剑"
     }
   ]
 }

@@ -1,4 +1,5 @@
 import AppKit
+import CoreText
 import Foundation
 import ReplayPassCore
 
@@ -18,6 +19,9 @@ final class AssetLoader {
             self.catalog = .empty
         }
         imageCache.countLimit = 400
+        if let fontURL = resourcesRoot?.appendingPathComponent("Fonts/SmileySans-Oblique.otf") {
+            CTFontManagerRegisterFontsForURL(fontURL as CFURL, .process, nil)
+        }
     }
 
     private static func locateResourcesRoot() -> URL? {
@@ -68,6 +72,18 @@ final class AssetLoader {
         }
         imageCache.setObject(img, forKey: key)
         return img
+    }
+
+    /// Sized up front so the SVG is drawn as vectors at the display scale.
+    func icon(_ name: String, size: CGFloat) -> NSImage? {
+        let key = "icon:\(name):\(size)" as NSString
+        if let cached = imageCache.object(forKey: key) { return cached }
+        guard let url = resourcesRoot?.appendingPathComponent("Icons/\(name).svg"),
+              let image = NSImage(contentsOf: url) else { return nil }
+        image.size = NSSize(width: size, height: size)
+        image.isTemplate = true
+        imageCache.setObject(image, forKey: key)
+        return image
     }
 
     /// Full-body render with transparency, used by the poster. Not cached: only one is shown at a time.

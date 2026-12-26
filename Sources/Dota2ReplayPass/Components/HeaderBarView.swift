@@ -10,21 +10,20 @@ struct HeaderBarView: View {
             BrandMark(size: 18)
 
             HStack(alignment: .firstTextBaseline, spacing: 6) {
-                Text("\(viewModel.snapshot.items.count)")
-                    .font(PassTheme.numerals(20))
+                Text(verbatim: "\(viewModel.snapshot.items.count)")
+                    .font(PassTheme.font(23))
                 Text(ReplayFormatters.byteCount(viewModel.snapshot.totalSizeBytes))
-                    .font(.system(size: 12))
-                    .monospacedDigit()
+                    .font(PassTheme.font(14))
                     .foregroundStyle(.secondary)
             }
-            .help("录像数量与占用空间")
+            .help("Replays and disk space used")
 
             Spacer()
 
             HStack(spacing: 4) {
-                IconButton(symbol: "arrow.clockwise", help: "刷新") { viewModel.refresh() }
-                IconButton(symbol: "folder", help: "打开录像目录") { viewModel.openReplaysDirectory() }
-                IconButton(symbol: "power", help: "退出") { NSApp.terminate(nil) }
+                IconButton(icon: .refresh, help: "Refresh") { viewModel.refresh() }
+                IconButton(icon: .folder, help: "Open Replays Folder") { viewModel.openReplaysDirectory() }
+                IconButton(icon: .quit, help: "Quit") { NSApp.terminate(nil) }
             }
         }
         .padding(.leading, 16)

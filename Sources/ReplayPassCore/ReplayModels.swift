@@ -39,51 +39,6 @@ public enum GameModeKind: String, Sendable, Equatable, Codable {
         default: return .other
         }
     }
-
-    public var shortLabel: String {
-        switch self {
-        case .turbo: return "Turbo"
-        case .ranked: return "Ranked"
-        case .allPick: return "AP"
-        case .captainsMode: return "CM"
-        case .singleDraft: return "SD"
-        case .randomDraft: return "RD"
-        case .abilityDraft: return "AD"
-        case .allRandom: return "AR"
-        case .event: return "Event"
-        case .custom: return "Custom"
-        case .other: return "Match"
-        }
-    }
-
-    public var zhLabel: String {
-        switch self {
-        case .turbo: return "加速模式"
-        case .ranked: return "天梯"
-        case .allPick: return "全英雄选择"
-        case .captainsMode: return "队长模式"
-        case .singleDraft: return "单一征召"
-        case .randomDraft: return "随机征召"
-        case .abilityDraft: return "技能征召"
-        case .allRandom: return "全随机"
-        case .event: return "活动模式"
-        case .custom: return "自定义"
-        case .other: return "普通对局"
-        }
-    }
-
-    public var sfSymbol: String {
-        switch self {
-        case .turbo: return "bolt.fill"
-        case .ranked: return "trophy.fill"
-        case .allPick: return "shield.lefthalf.filled"
-        case .captainsMode: return "crown.fill"
-        case .singleDraft, .randomDraft, .allRandom: return "dice.fill"
-        case .abilityDraft: return "sparkles"
-        case .event: return "flame.fill"
-        case .custom, .other: return "gamecontroller.fill"
-        }
-    }
 }
 
 public enum ReplaySyncStatus: Equatable, Sendable {
@@ -256,4 +211,5 @@ public struct ItemMeta: Codable, Equatable, Sendable {
     public let id: Int
     public let slug: String
     public let nameEn: String
+    public let nameZh: String
 }
