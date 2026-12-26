@@ -44,7 +44,10 @@ xcrun strip -S -x "$STAGE_APP/Contents/MacOS/Dota2ReplayPass"
 cp "$ICONS_DIR/AppIcon.icns" "$STAGE_APP/Contents/Resources/AppIcon.icns"
 cp "$ICONS_DIR/Assets.car" "$STAGE_APP/Contents/Resources/Assets.car"
 
-# Copy offline hero portraits, item icons, and catalog.json
+# Copy translations
+cp -R "$PROJECT_DIR"/Support/*.lproj "$STAGE_APP/Contents/Resources/"
+
+# Copy fonts, icons, offline hero portraits, item icons, and catalog.json
 cp -R "$PROJECT_DIR/Sources/Dota2ReplayPass/Resources" "$STAGE_APP/Contents/Resources/Resources"
 
 python3 - "$STAGE_APP" "$NAME" "$BUNDLE_ID" "$VERSION" "$BUILD_NUM" <<'PY'
@@ -62,8 +65,8 @@ plist = {
     "CFBundlePackageType": "APPL",
     "CFBundleShortVersionString": version,
     "CFBundleVersion": build_num,
-    "CFBundleDevelopmentRegion": "zh_CN",
-    "CFBundleLocalizations": ["zh_CN", "en"],
+    "CFBundleDevelopmentRegion": "en",
+    "CFBundleLocalizations": ["en", "zh-Hans"],
     "LSMinimumSystemVersion": "14.0",
     "LSUIElement": True,
     "NSHighResolutionCapable": True,

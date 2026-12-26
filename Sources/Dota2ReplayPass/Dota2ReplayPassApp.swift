@@ -159,7 +159,7 @@ final class ReplayPassAppDelegate: NSObject, NSApplicationDelegate, NSPopoverDel
             backing: .buffered,
             defer: false
         )
-        window.title = "分享海报"
+        window.title = String(localized: "Share Poster")
         window.titleVisibility = .hidden
         window.titlebarAppearsTransparent = true
         window.isMovableByWindowBackground = true

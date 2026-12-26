@@ -33,7 +33,7 @@ struct PopoverRootView: View {
         .overlay(alignment: .bottom) {
             if let toast = viewModel.toastMessage {
                 Text(toast)
-                    .font(.system(size: 12, weight: .medium))
+                    .font(PassTheme.font(14))
                     .foregroundStyle(PassTheme.panel)
                     .padding(.horizontal, 12)
                     .padding(.vertical, 7)
@@ -47,13 +47,13 @@ struct PopoverRootView: View {
 
     private func errorBanner(_ message: String) -> some View {
         HStack(spacing: 8) {
-            Image(systemName: "exclamationmark.triangle.fill")
+            GameIcon(name: .warning)
                 .foregroundStyle(PassTheme.warning)
             Text(message).lineLimit(2)
             Spacer()
-            IconButton(symbol: "xmark", help: "关闭") { viewModel.errorMessage = nil }
+            IconButton(icon: .cancel, help: "Close") { viewModel.errorMessage = nil }
         }
-        .font(.system(size: 12))
+        .font(PassTheme.font(13.5))
         .padding(.horizontal, 16)
         .padding(.bottom, 8)
     }
@@ -61,10 +61,10 @@ struct PopoverRootView: View {
     private var emptyState: some View {
         VStack(spacing: 10) {
             BrandMark(size: 34).foregroundStyle(.tertiary)
-            Text("还没有本地录像")
-                .font(.system(size: 13, weight: .medium))
-            Text("在 Dota 2 中下载录像后，会自动出现在这里。")
-                .font(.system(size: 12))
+            Text("No replays yet")
+                .font(PassTheme.font(17))
+            Text("Download a replay in Dota 2 and it will show up here.")
+                .font(PassTheme.font(14))
                 .foregroundStyle(.secondary)
         }
         .frame(maxWidth: .infinity)

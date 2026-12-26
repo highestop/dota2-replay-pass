@@ -12,7 +12,7 @@
 <p align="center">
   <a href="#get-started"><strong>Get started</strong></a> ·
   <a href="#privacy-and-safety">Privacy and safety</a><br>
-  macOS 14 or later · Works offline · Simplified Chinese UI
+  macOS 14 or later · Works offline · English and Simplified Chinese
 </p>
 
 > [!NOTE]
@@ -64,12 +64,19 @@ python3 scripts/fetch-assets.py   # refresh heroes and items after a Dota 2 upda
 
 Hero and item data comes from [OpenDota](https://www.opendota.com/) and the official [Dota 2 site](https://www.dota2.com/). Images come from Steam's public CDN.
 
+Translations live in `Support/*.lproj`. The app follows the system language. To choose a different one, add the app under **System Settings → General → Language & Region → Applications**.
+
 ## Feedback
 
 Found a bug or have an idea? [Open an issue](https://github.com/highestop/dota2-replay-pass/issues). Please leave out your Steam ID, match IDs, and replay index file. External pull requests are not accepted.
 
+## Credits
+
+- Typeface: [Smiley Sans](https://github.com/atelier-anchor/smiley-sans) by atelierAnchor, under the [SIL Open Font License 1.1](Sources/Dota2ReplayPass/Resources/Fonts/LICENSE.txt).
+- Icons: [game-icons.net](https://game-icons.net), under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). See the [author list](Sources/Dota2ReplayPass/Resources/Icons/CREDITS.md).
+
 ## License and disclaimer
 
-The code is available under the [MIT License](LICENSE). The license does not cover Dota 2 names, hero portraits and renders, or item icons, which belong to Valve Corporation.
+The code is available under the [MIT License](LICENSE). The license does not cover the typeface and icons credited above, or Dota 2 names, hero portraits and renders, or item icons, which belong to Valve Corporation.
 
 This is an unofficial fan project for personal, non-commercial use. It is not affiliated with or endorsed by Valve. If you hold the rights to any material here and want it removed, please open an issue.

@@ -37,10 +37,10 @@ final class ReplayPassViewModel: ObservableObject {
         do {
             _ = try store.updateTitle(for: item, newTitle: newTitle)
             let trimmed = newTitle.trimmingCharacters(in: .whitespacesAndNewlines)
-            showToast(trimmed.isEmpty ? "已清空别名（已备份索引）" : "已保存别名（已备份索引）")
+            showToast(trimmed.isEmpty ? String(localized: "Name cleared") : String(localized: "Name saved"))
             refresh()
         } catch {
-            errorMessage = error.localizedDescription
+            errorMessage = String(localized: "Could not rename this replay. \(error.localizedDescription)")
         }
     }
 
@@ -48,10 +48,10 @@ final class ReplayPassViewModel: ObservableObject {
         errorMessage = nil
         do {
             try store.deleteReplayFile(for: item)
-            showToast("已将 \(item.fileName) 移至废纸篓")
+            showToast(String(localized: "\(item.fileName) moved to Trash"))
             refresh()
         } catch {
-            errorMessage = error.localizedDescription
+            errorMessage = String(localized: "Could not move this replay to the Trash. \(error.localizedDescription)")
         }
     }
 
@@ -68,7 +68,7 @@ final class ReplayPassViewModel: ObservableObject {
         let pb = NSPasteboard.general
         pb.clearContents()
         pb.setString("\(item.matchID)", forType: .string)
-        showToast("已复制 #\(item.matchID)")
+        showToast(String(localized: "Copied #\(String(item.matchID))"))
     }
 
     func openSharePoster(for item: ReplayItem) {
@@ -95,14 +95,14 @@ enum ReplayFormatters {
         return String(format: "%.1f MB", mb)
     }
 
-    private static let full = formatter("yyyy年M月d日 HH:mm")
-    private static let currentYear = formatter("M月d日 HH:mm")
-    private static let otherYear = formatter("yyyy年M月d日")
+    private static let full = formatter("yyyy年M月d日 HH:mm", "MMM d, yyyy, HH:mm")
+    private static let currentYear = formatter("M月d日 HH:mm", "MMM d, HH:mm")
+    private static let otherYear = formatter("yyyy年M月d日", "MMM d, yyyy")
 
-    private static func formatter(_ format: String) -> DateFormatter {
+    private static func formatter(_ chinese: String, _ english: String) -> DateFormatter {
         let formatter = DateFormatter()
-        formatter.locale = Locale(identifier: "zh_CN")
-        formatter.dateFormat = format
+        formatter.locale = AppLanguage.locale
+        formatter.dateFormat = AppLanguage.isChinese ? chinese : english
         return formatter
     }
 
