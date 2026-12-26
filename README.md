@@ -32,7 +32,7 @@
 
 - **The whole match at a glance.** Radiant on the left, Dire on the right, the score in between, and your hero enlarged. The stub holds your K/D/A and items: green for a win, red for a loss.
 - **The file behind it.** See when you played, when you downloaded the replay, and how much disk space it takes. The newest match comes first.
-- **Names you will remember.** Rename a replay in place, and the name shows up in Dota 2 too.
+- **Names you will remember.** Rename a replay in place. Names are stored in Dota 2's own replay index.
 - **A poster worth sharing.** Turn any match you played into a portrait image led by your hero, then copy it or save it as a PNG.
 - **Quick housekeeping.** Reveal a replay in Finder, copy its match ID, or move it to the Trash.
 
